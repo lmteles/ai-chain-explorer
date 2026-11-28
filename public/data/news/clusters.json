@@ -1,7 +1,325 @@
 {
  "adapter": "news",
- "updated_at": "2026-11-28T08:27:50.129Z",
+ "updated_at": "2026-11-28T20:35:40.982Z",
  "clusters": [
+  {
+   "id": "c_940e5b0539",
+   "entity_ids": [
+    "nvidia"
+   ],
+   "first_seen": "2026-11-28T19:30:00Z",
+   "last_seen": "2026-11-28T19:30:00Z",
+   "headlines": [
+    {
+     "title": "Nvidia $950 billion comeback hides a 2028 retirement test",
+     "url": "https://www.aol.com/articles/nvidias-950-billion-comeback-hides-153300000.html",
+     "domain": "aol.com",
+     "seen": "2026-11-28T19:30:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_ea42cbee28",
+   "entity_ids": [
+    "alphabet"
+   ],
+   "first_seen": "2026-11-28T12:45:00Z",
+   "last_seen": "2026-11-28T19:15:00Z",
+   "headlines": [
+    {
+     "title": "Musk says Google wants to rent more computing capacity from SpaceX",
+     "url": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
+     "domain": "cnbc.com",
+     "seen": "2026-11-28T12:45:00Z",
+     "source": "gdelt"
+    },
+    {
+     "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+     "url": "https://bdnews24.com/technology/ihl472n2hc",
+     "domain": "bdnews24.com",
+     "seen": "2026-11-28T13:30:00Z",
+     "source": "gdelt"
+    },
+    {
+     "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/11/28/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex",
+     "domain": "freemalaysiatoday.com",
+     "seen": "2026-11-28T13:45:00Z",
+     "source": "gdelt"
+    },
+    {
+     "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+     "url": "https://arynews.tv/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex",
+     "domain": "arynews.tv",
+     "seen": "2026-11-28T17:30:00Z",
+     "source": "gdelt"
+    },
+    {
+     "title": "Google eyes additional computing capacity from Elon Musk SpaceX",
+     "url": "https://www.azernews.az/region/268309.html",
+     "domain": "azernews.az",
+     "seen": "2026-11-28T19:15:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_e768829326",
+   "entity_ids": [
+    "amazon"
+   ],
+   "first_seen": "2026-11-28T18:15:00Z",
+   "last_seen": "2026-11-28T19:15:00Z",
+   "headlines": [
+    {
+     "title": "Tech Stock Sell - Off : Down 13 %, Is Amazon a Buy Now ? ",
+     "url": "https://www.fool.com/investing/2026/11/28/tech-stock-sell-off-down-13-is-amazon-a-buy-now/",
+     "domain": "fool.com",
+     "seen": "2026-11-28T18:15:00Z",
+     "source": "gdelt"
+    },
+    {
+     "title": "Tech Stock Sell - Off : Down 13 %, Is Amazon a Buy Now ? ",
+     "url": "https://www.fool.com/investing/2026/11/28/tech-stock-sell-off-down-13-is-amazon-a-buy-now/?source=iedfolrf0000001",
+     "domain": "fool.com",
+     "seen": "2026-11-28T19:15:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_afb353a399",
+   "entity_ids": [
+    "nvidia"
+   ],
+   "first_seen": "2026-11-28T18:15:00Z",
+   "last_seen": "2026-11-28T19:15:00Z",
+   "headlines": [
+    {
+     "title": "What Nvidia Investors Should Watch During Jensen Huang Senate Hearing",
+     "url": "https://www.fool.com/investing/2026/11/28/what-nvidia-investors-should-watch-during-jensen-huang-s-senate-hearing/",
+     "domain": "fool.com",
+     "seen": "2026-11-28T18:15:00Z",
+     "source": "gdelt"
+    },
+    {
+     "title": "What Nvidia Investors Should Watch During Jensen Huang Senate Hearing",
+     "url": "https://www.fool.com/investing/2026/11/28/what-nvidia-investors-should-watch-during-jensen-huang-s-senate-hearing/?source=iedfolrf0000001",
+     "domain": "fool.com",
+     "seen": "2026-11-28T19:15:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_1f4ab2104d",
+   "entity_ids": [
+    "alphabet"
+   ],
+   "first_seen": "2026-11-28T18:15:00Z",
+   "last_seen": "2026-11-28T19:15:00Z",
+   "headlines": [
+    {
+     "title": "Alphabet Stock Is Near a 52 - Week Low . Here Why Id Buy the Dip . ",
+     "url": "https://www.aol.com/articles/alphabet-stock-near-52-week-165502000.html",
+     "domain": "aol.com",
+     "seen": "2026-11-28T18:15:00Z",
+     "source": "gdelt"
+    },
+    {
+     "title": "Alphabet Stock Is Near a 52 - Week Low . Here Why Id Buy the Dip . ",
+     "url": "https://www.fool.com/investing/2026/11/28/alphabet-stock-near-52-week-low-why-i-d-buy-the-dip/",
+     "domain": "fool.com",
+     "seen": "2026-11-28T18:15:00Z",
+     "source": "gdelt"
+    },
+    {
+     "title": "Alphabet Stock Is Near a 52 - Week Low . Here Why Id Buy the Dip . ",
+     "url": "https://www.fool.com/investing/2026/11/28/alphabet-stock-near-52-week-low-why-i-d-buy-the-dip/?source=iedfolrf0000001",
+     "domain": "fool.com",
+     "seen": "2026-11-28T19:15:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_9cc7fa4ee0",
+   "entity_ids": [
+    "broadcom"
+   ],
+   "first_seen": "2026-11-28T18:15:00Z",
+   "last_seen": "2026-11-28T19:15:00Z",
+   "headlines": [
+    {
+     "title": "Broadcom vs . Intel : Which Technology Stock Is a Better Buy for 2027 ? ",
+     "url": "https://www.fool.com/coverage/better-buy/2026/11/28/broadcom-vs-intel-which-technology-stock-is-a-better-buy-for-2027/",
+     "domain": "fool.com",
+     "seen": "2026-11-28T18:15:00Z",
+     "source": "gdelt"
+    },
+    {
+     "title": "Broadcom vs . Intel : Which Technology Stock Is a Better Buy for 2027 ? ",
+     "url": "https://www.fool.com/coverage/better-buy/2026/11/28/broadcom-vs-intel-which-technology-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
+     "domain": "fool.com",
+     "seen": "2026-11-28T19:15:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_8f1e172126",
+   "entity_ids": [
+    "anthropic"
+   ],
+   "first_seen": "2026-11-28T19:15:00Z",
+   "last_seen": "2026-11-28T19:15:00Z",
+   "headlines": [
+    {
+     "title": "Anthropic Is Headed for the Nasdaq - 100 . Here What That Means for QQQ Investors . ",
+     "url": "https://www.fool.com/investing/2026/11/28/anthropic-is-headed-for-the-nasdaq-100-here-s-what-that-means-for-qqq-investors/?source=iedfolrf0000001",
+     "domain": "fool.com",
+     "seen": "2026-11-28T19:15:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_205e995134",
+   "entity_ids": [
+    "samsung"
+   ],
+   "first_seen": "2026-11-28T19:15:00Z",
+   "last_seen": "2026-11-28T19:15:00Z",
+   "headlines": [
+    {
+     "title": "Best Black Friday SSD deals 2026 : Last - minute savings on SanDisk , Samsung and more",
+     "url": "https://www.zdnet.com/tech/best-last-minute-black-friday-ssd-deals-2026-2/",
+     "domain": "zdnet.com",
+     "seen": "2026-11-28T19:15:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_03a5f1d2fe",
+   "entity_ids": [
+    "meta"
+   ],
+   "first_seen": "2026-11-28T18:15:00Z",
+   "last_seen": "2026-11-28T18:15:00Z",
+   "headlines": [
+    {
+     "title": "De la caída al récord : las sorprendentes resurrecciones financieras de MicroStrategy , Meta y Solana",
+     "url": "https://www.elpais.com.uy/negocios/noticias/de-la-caida-al-record-las-sorprendentes-resurrecciones-financieras-de-microstrategy-meta-y-solana",
+     "domain": "elpais.com.uy",
+     "seen": "2026-11-28T18:15:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_2504a8e713",
+   "entity_ids": [
+    "tsmc"
+   ],
+   "first_seen": "2026-11-28T17:30:00Z",
+   "last_seen": "2026-11-28T17:30:00Z",
+   "headlines": [
+    {
+     "title": "Trump to break ground on TSMC $265 billion Phoenix chip expansion",
+     "url": "https://www.foxbusiness.com/politics/trump-break-ground-massive-arizona-chip-plant-expansion-expected-support-21000-jobs",
+     "domain": "foxbusiness.com",
+     "seen": "2026-11-28T17:30:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_a8096c24d5",
+   "entity_ids": [
+    "tesla"
+   ],
+   "first_seen": "2026-11-28T16:45:00Z",
+   "last_seen": "2026-11-28T16:45:00Z",
+   "headlines": [
+    {
+     "title": "Stellantis vs . Tesla : Which Automaker Giant Stock Is a Better Buy for 2027 ? ",
+     "url": "https://www.fool.com/coverage/better-buy/2026/11/28/stellantis-vs-tesla-which-automaker-giant-stock-is-a-better-buy-for-2027/",
+     "domain": "fool.com",
+     "seen": "2026-11-28T16:45:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_41131eb82b",
+   "entity_ids": [
+    "amazon"
+   ],
+   "first_seen": "2026-11-28T16:15:00Z",
+   "last_seen": "2026-11-28T16:15:00Z",
+   "headlines": [
+    {
+     "title": "Shop the 50+ Best Cyber Weekend Deals on Amazon",
+     "url": "https://www.esquire.com/lifestyle/a74547682/amazon-black-friday-sale-deals-2026/",
+     "domain": "esquire.com",
+     "seen": "2026-11-28T16:15:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_e9df7305ba",
+   "entity_ids": [
+    "meta"
+   ],
+   "first_seen": "2026-11-28T15:30:00Z",
+   "last_seen": "2026-11-28T15:30:00Z",
+   "headlines": [
+    {
+     "title": "Black Friday Meta Quest 3S deals are still live saving you up to 20 %- off , and getting you a free VR game",
+     "url": "https://www.techradar.com/computing/virtual-reality-augmented-reality/black-friday-meta-quest-3s-deals-are-still-live-saving-you-up-to-20-percent-off-and-getting-you-a-free-vr-game",
+     "domain": "techradar.com",
+     "seen": "2026-11-28T15:30:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_7f26890469",
+   "entity_ids": [
+    "samsung"
+   ],
+   "first_seen": "2026-11-28T13:30:00Z",
+   "last_seen": "2026-11-28T13:30:00Z",
+   "headlines": [
+    {
+     "title": "Samsung Nintendo Switch 2 Storage Deal Lives On , With the P9 Express microSDXC Still Well Below Its Previous Record Low",
+     "url": "https://gizmodo.com/samsungs-nintendo-switch-2-storage-deal-lives-on-with-the-p9-express-microsdxc-still-well-below-its-previous-record-low-2000846206",
+     "domain": "gizmodo.com",
+     "seen": "2026-11-28T13:30:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_82ed82e3a0",
+   "entity_ids": [
+    "nvidia"
+   ],
+   "first_seen": "2026-11-28T10:15:00Z",
+   "last_seen": "2026-11-28T10:15:00Z",
+   "headlines": [
+    {
+     "title": "Is Sandisk Stock a Buy After Kioxia and Nvidia Tested Flash Drives as Extra AI Memory ? ",
+     "url": "https://www.fool.com/investing/2026/11/28/is-sandisk-stock-a-buy-after-kioxia-and-nvidia-tested-flash-drives-as-extra-ai-memory/?source=iedfolrf0000001",
+     "domain": "fool.com",
+     "seen": "2026-11-28T10:15:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
   {
    "id": "c_28518f8c2b",
    "entity_ids": [
