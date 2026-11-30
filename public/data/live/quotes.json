@@ -1,6 +1,6 @@
 {
  "adapter": "quotes",
- "fetched_at": "2026-11-27T23:32:07.988Z",
+ "fetched_at": "2026-11-30T08:42:02.468Z",
  "metrics": [
   {
    "id": "mkt_microsoft_market_cap",
@@ -40,7 +40,7 @@
    "id": "mkt_alphabet_market_cap",
    "entity_id": "alphabet",
    "key": "market_cap",
-   "value": 3347.38,
+   "value": 3349.04,
    "low": null,
    "high": null,
    "unit": "USD_bn",
@@ -168,19 +168,6 @@
   }
  ],
  "history": [
-  {
-   "id": "mkt_microsoft_price_2025-11-28",
-   "entity_id": "microsoft",
-   "key": "price",
-   "period": "2025-11-28",
-   "end": "2025-11-28",
-   "value": 492.01,
-   "unit": "USD",
-   "source_ids": [
-    "fmp_quotes"
-   ],
-   "derived": false
-  },
   {
    "id": "mkt_microsoft_price_2025-12-05",
    "entity_id": "microsoft",
@@ -825,19 +812,6 @@
    "period": "2026-11-27",
    "end": "2026-11-27",
    "value": 492.85,
-   "unit": "USD",
-   "source_ids": [
-    "fmp_quotes"
-   ],
-   "derived": false
-  },
-  {
-   "id": "mkt_amazon_price_2025-11-28",
-   "entity_id": "amazon",
-   "key": "price",
-   "period": "2025-11-28",
-   "end": "2025-11-28",
-   "value": 233.22,
    "unit": "USD",
    "source_ids": [
     "fmp_quotes"
@@ -1495,19 +1469,6 @@
    "derived": false
   },
   {
-   "id": "mkt_alphabet_price_2025-11-28",
-   "entity_id": "alphabet",
-   "key": "price",
-   "period": "2025-11-28",
-   "end": "2025-11-28",
-   "value": 320.18,
-   "unit": "USD",
-   "source_ids": [
-    "fmp_quotes"
-   ],
-   "derived": false
-  },
-  {
    "id": "mkt_alphabet_price_2025-12-05",
    "entity_id": "alphabet",
    "key": "price",
@@ -2151,19 +2112,6 @@
    "period": "2026-11-27",
    "end": "2026-11-27",
    "value": 274.96,
-   "unit": "USD",
-   "source_ids": [
-    "fmp_quotes"
-   ],
-   "derived": false
-  },
-  {
-   "id": "mkt_meta_price_2025-11-28",
-   "entity_id": "meta",
-   "key": "price",
-   "period": "2025-11-28",
-   "end": "2025-11-28",
-   "value": 647.95,
    "unit": "USD",
    "source_ids": [
     "fmp_quotes"
@@ -2821,19 +2769,6 @@
    "derived": false
   },
   {
-   "id": "mkt_nvidia_price_2025-11-28",
-   "entity_id": "nvidia",
-   "key": "price",
-   "period": "2025-11-28",
-   "end": "2025-11-28",
-   "value": 177,
-   "unit": "USD",
-   "source_ids": [
-    "fmp_quotes"
-   ],
-   "derived": false
-  },
-  {
    "id": "mkt_nvidia_price_2025-12-05",
    "entity_id": "nvidia",
    "key": "price",
@@ -3477,19 +3412,6 @@
    "period": "2026-11-27",
    "end": "2026-11-27",
    "value": 150.49,
-   "unit": "USD",
-   "source_ids": [
-    "fmp_quotes"
-   ],
-   "derived": false
-  },
-  {
-   "id": "mkt_amd_price_2025-11-28",
-   "entity_id": "amd",
-   "key": "price",
-   "period": "2025-11-28",
-   "end": "2025-11-28",
-   "value": 217.53,
    "unit": "USD",
    "source_ids": [
     "fmp_quotes"
@@ -4147,19 +4069,6 @@
    "derived": false
   },
   {
-   "id": "mkt_apple_price_2025-11-28",
-   "entity_id": "apple",
-   "key": "price",
-   "period": "2025-11-28",
-   "end": "2025-11-28",
-   "value": 278.85,
-   "unit": "USD",
-   "source_ids": [
-    "fmp_quotes"
-   ],
-   "derived": false
-  },
-  {
    "id": "mkt_apple_price_2025-12-05",
    "entity_id": "apple",
    "key": "price",
@@ -4810,19 +4719,6 @@
    "derived": false
   },
   {
-   "id": "mkt_tesla_price_2025-11-28",
-   "entity_id": "tesla",
-   "key": "price",
-   "period": "2025-11-28",
-   "end": "2025-11-28",
-   "value": 430.17,
-   "unit": "USD",
-   "source_ids": [
-    "fmp_quotes"
-   ],
-   "derived": false
-  },
-  {
    "id": "mkt_tesla_price_2025-12-05",
    "entity_id": "tesla",
    "key": "price",
@@ -5466,19 +5362,6 @@
    "period": "2026-11-27",
    "end": "2026-11-27",
    "value": 400,
-   "unit": "USD",
-   "source_ids": [
-    "fmp_quotes"
-   ],
-   "derived": false
-  },
-  {
-   "id": "mkt_tsmc_price_2025-11-28",
-   "entity_id": "tsmc",
-   "key": "price",
-   "period": "2025-11-28",
-   "end": "2025-11-28",
-   "value": 291.51,
    "unit": "USD",
    "source_ids": [
     "fmp_quotes"
