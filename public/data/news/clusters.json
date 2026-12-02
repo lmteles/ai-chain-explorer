@@ -1,7 +1,175 @@
 {
  "adapter": "news",
- "updated_at": "2026-12-01T03:12:04.612Z",
+ "updated_at": "2026-12-02T03:34:35.854Z",
  "clusters": [
+  {
+   "id": "c_e5de192aed",
+   "entity_ids": [
+    "oracle"
+   ],
+   "first_seen": "2026-12-02T02:45:00Z",
+   "last_seen": "2026-12-02T03:00:00Z",
+   "headlines": [
+    {
+     "title": "Warren Buffett ,  Oracle  to generations of investors , dies at 96",
+     "url": "https://theprovince.com/news/warren-buffett-oracle-to-generations-of-investors-dies-at-96/wcm/f193630e-47f8-44b7-99e4-4f04cc247e8d",
+     "domain": "theprovince.com",
+     "seen": "2026-12-02T02:45:00Z",
+     "source": "gdelt"
+    },
+    {
+     "title": "Warren Buffett ,  Oracle  to Generations of Investors , Dies at 96",
+     "url": "https://www.insurancejournal.com/news/national/2026/12/01/894179.htm",
+     "domain": "insurancejournal.com",
+     "seen": "2026-12-02T02:45:00Z",
+     "source": "gdelt"
+    },
+    {
+     "title": "Warren Buffett ,  Oracle  to generations of investors , dies at 96",
+     "url": "https://calgaryherald.com/news/warren-buffett-oracle-to-generations-of-investors-dies-at-96/",
+     "domain": "calgaryherald.com",
+     "seen": "2026-12-02T03:00:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_f06af59ff1",
+   "entity_ids": [
+    "oracle"
+   ],
+   "first_seen": "2026-12-02T03:00:00Z",
+   "last_seen": "2026-12-02T03:00:00Z",
+   "headlines": [
+    {
+     "title": "Oracle offers $540M in power bill credits as part of Project Jupiter benefits proposal",
+     "url": "https://cbs4local.com/newsletter-daily/oracle-offers-540m-in-power-bill-credits-as-part-of-project-jupiter-benefits-proposal",
+     "domain": "cbs4local.com",
+     "seen": "2026-12-02T03:00:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_061b1a51cd",
+   "entity_ids": [
+    "meta"
+   ],
+   "first_seen": "2026-12-02T03:00:00Z",
+   "last_seen": "2026-12-02T03:00:00Z",
+   "headlines": [
+    {
+     "title": "El Paso receives $4 million Meta grant for solar lights , parks and school upgrades",
+     "url": "https://cbs4local.com/newsletter-daily/el-paso-receives-4-million-meta-grant-for-solar-lights-parks-and-school-upgrades",
+     "domain": "cbs4local.com",
+     "seen": "2026-12-02T03:00:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_afcfedb5a9",
+   "entity_ids": [
+    "oracle"
+   ],
+   "first_seen": "2026-12-02T03:00:00Z",
+   "last_seen": "2026-12-02T03:00:00Z",
+   "headlines": [
+    {
+     "title": "Warren Buffett ( 1930 – 2026 ): 8 Timeless Investing Lessons From the Oracle of Omaha",
+     "url": "https://www.aol.com/articles/warren-buffett-1930-2026-8-013001000.html",
+     "domain": "aol.com",
+     "seen": "2026-12-02T03:00:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_e7f7f73aed",
+   "entity_ids": [
+    "nvidia"
+   ],
+   "first_seen": "2026-12-02T02:30:00Z",
+   "last_seen": "2026-12-02T02:30:00Z",
+   "headlines": [
+    {
+     "title": "Nvidia , partners target US$500 billion in US AI infrastructure production",
+     "url": "https://www.digitimes.com/news/a20261202VL211/nvidia-infrastructure-manufacturing-production-capacity.html",
+     "domain": "digitimes.com",
+     "seen": "2026-12-02T02:30:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_574d73863e",
+   "entity_ids": [
+    "openai",
+    "amazon"
+   ],
+   "first_seen": "2026-12-01T16:30:00.000Z",
+   "last_seen": "2026-12-01T16:30:00.000Z",
+   "headlines": [
+    {
+     "title": "OpenAI and AWS expand partnership at re:Invent",
+     "url": "https://openai.com/index/openai-aws-reinvent-2026",
+     "domain": "openai.com",
+     "seen": "2026-12-01T16:30:00.000Z",
+     "source": "rss"
+    }
+   ]
+  },
+  {
+   "id": "c_21d0a515c8",
+   "entity_ids": [
+    "nvidia"
+   ],
+   "first_seen": "2026-12-01T10:00:05.000Z",
+   "last_seen": "2026-12-01T10:00:05.000Z",
+   "headlines": [
+    {
+     "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+     "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+     "domain": "blogs.nvidia.com",
+     "seen": "2026-12-01T10:00:05.000Z",
+     "source": "rss"
+    }
+   ]
+  },
+  {
+   "id": "c_f0ae51f431",
+   "entity_ids": [
+    "nvidia"
+   ],
+   "first_seen": "2026-12-01T10:00:00.000Z",
+   "last_seen": "2026-12-01T10:00:00.000Z",
+   "headlines": [
+    {
+     "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+     "domain": "nvidianews.nvidia.com",
+     "seen": "2026-12-01T10:00:00.000Z",
+     "source": "rss"
+    }
+   ]
+  },
+  {
+   "id": "c_ae13d18283",
+   "entity_ids": [
+    "nvidia"
+   ],
+   "first_seen": "2026-12-01T10:00:00.000Z",
+   "last_seen": "2026-12-01T10:00:00.000Z",
+   "headlines": [
+    {
+     "title": "NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers",
+     "domain": "nvidianews.nvidia.com",
+     "seen": "2026-12-01T10:00:00.000Z",
+     "source": "rss"
+    }
+   ]
+  },
   {
    "id": "c_37991df881",
    "entity_ids": [
@@ -4641,483 +4809,6 @@
      "url": "https://sapo.pt/artigo/apple-nvidia-e-multimilionarios-financiam-salao-de-baile-de-trump-com-milhoes-de-dolares-6ad47d8b67f99269c8a5b8a6",
      "domain": "sapo.pt",
      "seen": "2026-10-18T09:00:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_fedce5029d",
-   "entity_ids": [
-    "alphabet"
-   ],
-   "first_seen": "2026-10-18T00:00:00Z",
-   "last_seen": "2026-10-18T01:00:00Z",
-   "headlines": [
-    {
-     "title": "Greg Abel Made Major Additions to Alphabet and Delta Last Quarter While Berkshire Bought Back $4 . 4 Billion of Its Own Stock . Is This a Buying Signal Investors Should Watch ? ",
-     "url": "https://www.fool.com/investing/2026/10/17/greg-abel-made-major-additions-to-alphabet-and-del/",
-     "domain": "fool.com",
-     "seen": "2026-10-18T00:00:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "Greg Abel Made Major Additions to Alphabet and Delta Last Quarter While Berkshire Bought Back $4 . 4 Billion of Its Own Stock . Is This a Buying Signal Investors Should Watch ? ",
-     "url": "https://www.fool.com/investing/2026/10/17/greg-abel-made-major-additions-to-alphabet-and-del/?source=iedfolrf0000001",
-     "domain": "fool.com",
-     "seen": "2026-10-18T01:00:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_181f6cf8dc",
-   "entity_ids": [
-    "nvidia"
-   ],
-   "first_seen": "2026-10-18T01:00:00Z",
-   "last_seen": "2026-10-18T01:00:00Z",
-   "headlines": [
-    {
-     "title": "How Nvidia Could Make $150 Billion Look Small",
-     "url": "https://www.fool.com/investing/2026/10/17/how-nvidia-could-make-usd150-billion-look-small/?source=iedfolrf0000001",
-     "domain": "fool.com",
-     "seen": "2026-10-18T01:00:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_5fba449f2b",
-   "entity_ids": [
-    "alphabet"
-   ],
-   "first_seen": "2026-10-17T23:30:00Z",
-   "last_seen": "2026-10-18T00:00:00Z",
-   "headlines": [
-    {
-     "title": "Should You Buy NuScale at $6 After the Google Rally ? Here the Next Catalyst That Could Send It Higher . ",
-     "url": "https://www.aol.com/articles/buy-nuscale-6-google-rally-222500000.html",
-     "domain": "aol.com",
-     "seen": "2026-10-17T23:30:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "Should You Buy NuScale at $6 After the Google Rally ? Here the Next Catalyst That Could Send It Higher . ",
-     "url": "https://www.fool.com/investing/2026/10/17/should-you-buy-nuscale-at-6-after-the-google-rally/",
-     "domain": "fool.com",
-     "seen": "2026-10-18T00:00:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_68cedab296",
-   "entity_ids": [
-    "tsmc"
-   ],
-   "first_seen": "2026-10-17T19:30:00Z",
-   "last_seen": "2026-10-17T19:30:00Z",
-   "headlines": [
-    {
-     "title": "TSMC Keeps 2026 Spending Plan at Up to $64 Billion Amid Tool Constraints",
-     "url": "https://econotimes.com/TSMC-Keeps-2026-Spending-Plan-at-Up-to-64-Billion-Amid-Tool-Constraints-1756026",
-     "domain": "econotimes.com",
-     "seen": "2026-10-17T19:30:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_2581955527",
-   "entity_ids": [
-    "oracle"
-   ],
-   "first_seen": "2026-10-17T19:00:00Z",
-   "last_seen": "2026-10-17T19:15:00Z",
-   "headlines": [
-    {
-     "title": "Oracle Real Growth Story Is Hiding in Its $664 Billion Backlog",
-     "url": "https://www.aol.com/articles/oracles-real-growth-story-hiding-182000000.html",
-     "domain": "aol.com",
-     "seen": "2026-10-17T19:00:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "Oracle Real Growth Story Is Hiding in Its $664 Billion Backlog",
-     "url": "https://www.fool.com/investing/2026/10/17/oracles-real-growth-story-is-hiding-in-its-664-bil/",
-     "domain": "fool.com",
-     "seen": "2026-10-17T19:15:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_c029722955",
-   "entity_ids": [
-    "apple"
-   ],
-   "first_seen": "2026-10-17T19:15:00Z",
-   "last_seen": "2026-10-17T19:15:00Z",
-   "headlines": [
-    {
-     "title": "Is Apple foldable iPhone Duo worth $2 , 000 ? See how it stacks up against other foldable phones . ",
-     "url": "https://www.morningstar.com/news/marketwatch/20261017119/is-apples-foldable-iphone-duo-worth-2000-see-how-it-stacks-up-against-other-foldable-phones",
-     "domain": "morningstar.com",
-     "seen": "2026-10-17T19:15:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_08f837d19c",
-   "entity_ids": [
-    "amd"
-   ],
-   "first_seen": "2026-10-17T19:00:00Z",
-   "last_seen": "2026-10-17T19:00:00Z",
-   "headlines": [
-    {
-     "title": "1 Red Flag That AMD Investors Should Be Aware Of Now",
-     "url": "https://www.aol.com/articles/1-red-flag-amd-investors-165000000.html",
-     "domain": "aol.com",
-     "seen": "2026-10-17T19:00:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_9342a708a1",
-   "entity_ids": [
-    "apple"
-   ],
-   "first_seen": "2026-10-17T17:45:00Z",
-   "last_seen": "2026-10-17T17:45:00Z",
-   "headlines": [
-    {
-     "title": "$10 , 000 Invested in Apple Could Be Worth This Much by 2031",
-     "url": "https://www.aol.com/articles/10-000-invested-apple-could-154902000.html",
-     "domain": "aol.com",
-     "seen": "2026-10-17T17:45:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_0609aa8f45",
-   "entity_ids": [
-    "nvidia"
-   ],
-   "first_seen": "2026-10-17T16:15:00Z",
-   "last_seen": "2026-10-17T16:15:00Z",
-   "headlines": [
-    {
-     "title": "Quad 8 - pin mod protects the $8 , 500 RTX 5090 you cant replace from melting modder custom power solution claims to fix Nvidia 16 - pin GPU meltdowns",
-     "url": "https://www.tomshardware.com/pc-components/gpus/quad-8-pin-mod-protects-the-usd8-500-rtx-5090-you-cant-replace-from-melting-modders-custom-power-solution-claims-to-fix-nvidia-16-pin-gpu-meltdowns",
-     "domain": "tomshardware.com",
-     "seen": "2026-10-17T16:15:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_e9b82bfa14",
-   "entity_ids": [
-    "amazon",
-    "nvidia"
-   ],
-   "first_seen": "2026-10-17T16:15:00Z",
-   "last_seen": "2026-10-17T16:15:00Z",
-   "headlines": [
-    {
-     "title": "Nvidia reportedly insists the RTX 5090 isnt dead despite severe shortages and removed listings at multiple retailers flagship GPU is missing from Nvidia store and commands $8 , 500 on Amazon",
-     "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-reportedly-insists-the-rtx-5090-isnt-dead-despite-severe-shortages-and-removed-listings-at-multiple-retailers-flagship-gpu-is-missing-from-nvidias-store-and-commands-usd8-500-on-amazon",
-     "domain": "tomshardware.com",
-     "seen": "2026-10-17T16:15:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_199fac53e5",
-   "entity_ids": [
-    "microsoft"
-   ],
-   "first_seen": "2026-10-17T14:45:00Z",
-   "last_seen": "2026-10-17T15:30:00Z",
-   "headlines": [
-    {
-     "title": "Here How Microsoft $175 Billion in Capital Expenditures Is Hurting Its Business",
-     "url": "https://www.fool.com/investing/2026/10/17/heres-how-microsofts-175-billion-in-capital-expend/",
-     "domain": "fool.com",
-     "seen": "2026-10-17T14:45:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "Here How Microsoft $175 Billion in Capital Expenditures Is Hurting Its Business",
-     "url": "https://www.fool.com/investing/2026/10/17/heres-how-microsofts-175-billion-in-capital-expend/?source=iedfolrf0000001",
-     "domain": "fool.com",
-     "seen": "2026-10-17T15:00:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "Here How Microsoft $175 Billion in Capital Expenditures Is Hurting Its Business",
-     "url": "https://www.aol.com/articles/heres-microsofts-175-billion-capital-143600000.html",
-     "domain": "aol.com",
-     "seen": "2026-10-17T15:30:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_e8498283be",
-   "entity_ids": [
-    "apple"
-   ],
-   "first_seen": "2026-10-17T13:00:00Z",
-   "last_seen": "2026-10-17T13:00:00Z",
-   "headlines": [
-    {
-     "title": "Instamart Quick India Movement Sale : Deals on Apple , Nothing , Ninja and Bergner",
-     "url": "https://www.hindustantimes.com/genesis/instamart-quick-india-movement-sale-deals-on-apple-nothing-ninja-and-bergner-101792236405528.html",
-     "domain": "hindustantimes.com",
-     "seen": "2026-10-17T13:00:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_c73eefeb3b",
-   "entity_ids": [
-    "microsoft",
-    "amazon"
-   ],
-   "first_seen": "2026-10-17T08:15:00Z",
-   "last_seen": "2026-10-17T08:15:00Z",
-   "headlines": [
-    {
-     "title": "14 best deals from the Amazon united kingdom weekend sale all the top offers from Lego , Ninja , Microsoft , Shark , Bose , and more Id buy",
-     "url": "https://www.techradar.com/seasonal-sales/14-best-deals-from-the-amazon-uk-weekend-sale-all-the-top-offers-from-lego-ninja-microsoft-shark-bose-and-more-id-buy",
-     "domain": "techradar.com",
-     "seen": "2026-10-17T08:15:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_9b894c1a57",
-   "entity_ids": [
-    "amazon"
-   ],
-   "first_seen": "2026-10-17T05:00:00Z",
-   "last_seen": "2026-10-17T05:00:00Z",
-   "headlines": [
-    {
-     "title": "Landmark Mount Baker development blooming from public , private partnership , UW & Amazon",
-     "url": "https://komonews.com/news/local/landmark-mount-baker-development-blooming-from-public-private-partnership-uw-amazon-living-next-to-light-rail-uw-rainer-valley",
-     "domain": "komonews.com",
-     "seen": "2026-10-17T05:00:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_a169a087b9",
-   "entity_ids": [
-    "anthropic"
-   ],
-   "first_seen": "2026-10-17T05:00:00Z",
-   "last_seen": "2026-10-17T05:00:00Z",
-   "headlines": [
-    {
-     "title": "Anthropic $2 trillion IPO dream hits a new reality",
-     "url": "https://www.aol.com/articles/anthropic-2-trillion-ipo-dream-000700000.html",
-     "domain": "aol.com",
-     "seen": "2026-10-17T05:00:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_9cd6c75ac1",
-   "entity_ids": [
-    "asml"
-   ],
-   "first_seen": "2026-10-16T23:45:00Z",
-   "last_seen": "2026-10-17T04:15:00Z",
-   "headlines": [
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.indiagazette.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "indiagazette.com",
-     "seen": "2026-10-16T23:45:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.srilankasource.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "srilankasource.com",
-     "seen": "2026-10-17T00:00:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.jamaicantimes.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "jamaicantimes.com",
-     "seen": "2026-10-17T00:00:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.newyorktelegraph.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "newyorktelegraph.com",
-     "seen": "2026-10-17T00:00:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.afghanistansun.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "afghanistansun.com",
-     "seen": "2026-10-17T00:00:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.haitisun.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "haitisun.com",
-     "seen": "2026-10-17T00:15:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.newyorkstatesman.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "newyorkstatesman.com",
-     "seen": "2026-10-17T00:15:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.stlouisstar.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "stlouisstar.com",
-     "seen": "2026-10-17T00:15:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.asiabulletin.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "asiabulletin.com",
-     "seen": "2026-10-17T00:30:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.iranherald.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "iranherald.com",
-     "seen": "2026-10-17T00:30:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.argentinastar.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "argentinastar.com",
-     "seen": "2026-10-17T00:30:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.utahindependent.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "utahindependent.com",
-     "seen": "2026-10-17T01:00:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.austinglobe.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "austinglobe.com",
-     "seen": "2026-10-17T01:00:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.russiaherald.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "russiaherald.com",
-     "seen": "2026-10-17T01:00:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.pakistantelegraph.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "pakistantelegraph.com",
-     "seen": "2026-10-17T01:00:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.neworleanssun.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "neworleanssun.com",
-     "seen": "2026-10-17T02:30:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.hawaiitelegraph.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "hawaiitelegraph.com",
-     "seen": "2026-10-17T02:30:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.trinidadtimes.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "trinidadtimes.com",
-     "seen": "2026-10-17T03:00:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.clevelandstar.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "clevelandstar.com",
-     "seen": "2026-10-17T03:00:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.californiatelegraph.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "californiatelegraph.com",
-     "seen": "2026-10-17T04:00:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.singaporestar.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "singaporestar.com",
-     "seen": "2026-10-17T04:00:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.phoenixherald.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "phoenixherald.com",
-     "seen": "2026-10-17T04:00:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.hongkongherald.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "hongkongherald.com",
-     "seen": "2026-10-17T04:00:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.newzealandstar.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "newzealandstar.com",
-     "seen": "2026-10-17T04:15:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "ASML says strong chip orders signal AI spending boom has room to run",
-     "url": "http://www.memphissun.com/news/279374422/asml-says-strong-chip-orders-signal-ai-spending-boom-has-room-to-run",
-     "domain": "memphissun.com",
-     "seen": "2026-10-17T04:15:00Z",
      "source": "gdelt"
     }
    ]
