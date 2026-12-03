@@ -1,7 +1,41 @@
 {
  "adapter": "news",
- "updated_at": "2026-12-02T03:34:35.854Z",
+ "updated_at": "2026-12-03T08:17:13.723Z",
  "clusters": [
+  {
+   "id": "c_47b6868cff",
+   "entity_ids": [
+    "openai"
+   ],
+   "first_seen": "2026-12-03T02:30:00Z",
+   "last_seen": "2026-12-03T02:30:00Z",
+   "headlines": [
+    {
+     "title": "OpenAI and SpaceX strike deal to bring GPT - 6 models to Grok Build",
+     "url": "https://www.thenews.com.pk/latest/1426154-openai-and-spacex-strike-deal-to-bring-gpt-6-models-to-grok-build",
+     "domain": "thenews.com.pk",
+     "seen": "2026-12-03T02:30:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_06f38d0d32",
+   "entity_ids": [
+    "amazon"
+   ],
+   "first_seen": "2026-12-03T00:30:00Z",
+   "last_seen": "2026-12-03T00:30:00Z",
+   "headlines": [
+    {
+     "title": "Warren Buffett Biggest Investment Mistakes : Missing Out on Amazon",
+     "url": "https://radaronline.com/p/warren-buffett-greatest-investment-mistakes-amazon-google/",
+     "domain": "radaronline.com",
+     "seen": "2026-12-03T00:30:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
   {
    "id": "c_e5de192aed",
    "entity_ids": [
@@ -4532,283 +4566,6 @@
      "url": "https://www.digit.in/news/mobile-phones/apple-iphone-duo-battery-capacity-revealed-here-is-how-it-compares-to-samsung-galaxy-z-fold-8.html",
      "domain": "digit.in",
      "seen": "2026-10-19T08:30:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_982bbbceda",
-   "entity_ids": [
-    "nvidia"
-   ],
-   "first_seen": "2026-10-15T17:30:00.000Z",
-   "last_seen": "2026-10-19T04:15:00Z",
-   "headlines": [
-    {
-     "title": "Volvo Cars and NVIDIA Expand Partnership to Advance Safe Automated Driving",
-     "url": "https://nvidianews.nvidia.com/news/volvo-cars-and-nvidia-expand-partnership-to-advance-safe-automated-driving",
-     "domain": "nvidianews.nvidia.com",
-     "seen": "2026-10-15T17:30:00.000Z",
-     "source": "rss"
-    },
-    {
-     "title": "Mercedes-Benz and NVIDIA Expand Strategic Partnership to Advance Safe Highly Automated Driving in the Next Decade",
-     "url": "https://nvidianews.nvidia.com/news/mercedes-benz-and-nvidia-expand-strategic-partnership-to-advance-safe-highly-automated-driving-in-the-next-decade",
-     "domain": "nvidianews.nvidia.com",
-     "seen": "2026-10-16T08:00:00.000Z",
-     "source": "rss"
-    },
-    {
-     "title": "Mercedes - Benz , NVIDIA Expand Automated Driving Partnership with AI - Powered Driving Systems",
-     "url": "https://www.thefastmode.com/technology-and-solution-trends/51069-mercedes-benz-nvidia-expand-automated-driving-partnership-with-ai-powered-driving-systems",
-     "domain": "thefastmode.com",
-     "seen": "2026-10-19T04:15:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_a59022bd6b",
-   "entity_ids": [
-    "anthropic"
-   ],
-   "first_seen": "2026-10-19T01:00:00Z",
-   "last_seen": "2026-10-19T01:15:00Z",
-   "headlines": [
-    {
-     "title": "Anthropic to commit to new  public benefit fund  ",
-     "url": "https://www.standard.net.au/story/9370869/anthropic-to-commit-to-new-public-benefit-fund/",
-     "domain": "standard.net.au",
-     "seen": "2026-10-19T01:00:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "Anthropic to commit to new  public benefit fund  ",
-     "url": "https://www.crookwellgazette.com.au/story/9370869/anthropic-to-commit-to-new-public-benefit-fund/",
-     "domain": "crookwellgazette.com.au",
-     "seen": "2026-10-19T01:15:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_bb3f5bac7b",
-   "entity_ids": [
-    "apple"
-   ],
-   "first_seen": "2026-10-19T01:00:00Z",
-   "last_seen": "2026-10-19T01:00:00Z",
-   "headlines": [
-    {
-     "title": "Apple ( NASDAQ : AAPL ) Launches $299 HomeView Smart Hub Powered By Siri AI At Center Of $250M Settlement",
-     "url": "https://www.foreignpolicyjournal.com/2026/10/18/apple-nasdaq-aapl-launches-299-homeview-smart-hub-powered-by-siri-ai-at-center-of-250m-settlement/",
-     "domain": "foreignpolicyjournal.com",
-     "seen": "2026-10-19T01:00:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_f360de267f",
-   "entity_ids": [
-    "tsmc"
-   ],
-   "first_seen": "2026-10-18T21:00:00Z",
-   "last_seen": "2026-10-18T21:00:00Z",
-   "headlines": [
-    {
-     "title": "Taiwan Semiconductor Just Proved Why It a Top AI Investment",
-     "url": "https://www.fool.com/investing/2026/10/18/taiwan-semiconductor-just-proved-why-its-a-top-ai/?source=iedfolrf0000001",
-     "domain": "fool.com",
-     "seen": "2026-10-18T21:00:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_dbc356eb52",
-   "entity_ids": [
-    "microsoft"
-   ],
-   "first_seen": "2026-10-18T20:45:00Z",
-   "last_seen": "2026-10-18T20:45:00Z",
-   "headlines": [
-    {
-     "title": "UBS Raises Microsoft ( NASDAQ : MSFT ) Price Target To $675 , Calls Stock Valuation  Not Stretched  ",
-     "url": "https://www.foreignpolicyjournal.com/2026/10/18/ubs-raises-microsoft-nasdaq-msft-price-target-to-675-calls-stock-valuation-not-stretched/",
-     "domain": "foreignpolicyjournal.com",
-     "seen": "2026-10-18T20:45:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_15efab791a",
-   "entity_ids": [
-    "microsoft"
-   ],
-   "first_seen": "2026-10-18T18:45:00Z",
-   "last_seen": "2026-10-18T18:45:00Z",
-   "headlines": [
-    {
-     "title": "Microsoft axes major Nscale deal in blow to Australian AI entrepreneur",
-     "url": "https://www.afr.com/technology/microsoft-axes-major-nscale-deal-in-blow-to-australian-ai-entrepreneur-20261019-p616jh",
-     "domain": "afr.com",
-     "seen": "2026-10-18T18:45:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_dd11f7cf72",
-   "entity_ids": [
-    "apple"
-   ],
-   "first_seen": "2026-10-18T18:15:00Z",
-   "last_seen": "2026-10-18T18:15:00Z",
-   "headlines": [
-    {
-     "title": "Apple foldable iPhone faces January 2027 delivery dates in UAE amid huge pre - order demand - Emirates 24",
-     "url": "https://www.emirates247.com/technology/apples-foldable-iphone-faces-january-2027-delivery-dates-in-uae-amid-huge-pre-order-demand/6884",
-     "domain": "emirates247.com",
-     "seen": "2026-10-18T18:15:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_4d067ed709",
-   "entity_ids": [
-    "oracle"
-   ],
-   "first_seen": "2026-10-18T16:45:00Z",
-   "last_seen": "2026-10-18T16:45:00Z",
-   "headlines": [
-    {
-     "title": "Oracle ( ORCL ) Has Fallen 54 % and 80 % of Analysts Still Say Buy . Why ? ",
-     "url": "https://www.insidermonkey.com/news/oracle-orcl-has-fallen-54-and-80-of-analysts-still-say-buy-why-1855551/",
-     "domain": "insidermonkey.com",
-     "seen": "2026-10-18T16:45:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_2b71717800",
-   "entity_ids": [
-    "amazon"
-   ],
-   "first_seen": "2026-10-18T16:45:00Z",
-   "last_seen": "2026-10-18T16:45:00Z",
-   "headlines": [
-    {
-     "title": "Amazon ( AMZN ) Is A Proven Capital Allocator . But Can it Pass Its $220 Billion Test ? ",
-     "url": "https://www.insidermonkey.com/news/amazon-amzn-is-a-proven-capital-allocator-but-can-it-pass-its-220-billion-test-1855291/",
-     "domain": "insidermonkey.com",
-     "seen": "2026-10-18T16:45:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_5a5681acc6",
-   "entity_ids": [
-    "asml"
-   ],
-   "first_seen": "2026-10-18T10:30:00Z",
-   "last_seen": "2026-10-18T10:30:00Z",
-   "headlines": [
-    {
-     "title": "ASML Holding N . V . ( NASDAQ : ASML ) Stock Has Average Target Price of $2 , 085 . 38 According to Analysts",
-     "url": "https://www.themarketsdaily.com/2026/10/18/asml-holding-n-v-nasdaqasml-stock-has-average-target-price-of-2085-38-according-to-analysts.html",
-     "domain": "themarketsdaily.com",
-     "seen": "2026-10-18T10:30:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_1b63dbaa31",
-   "entity_ids": [
-    "amazon"
-   ],
-   "first_seen": "2026-10-18T10:30:00Z",
-   "last_seen": "2026-10-18T10:30:00Z",
-   "headlines": [
-    {
-     "title": "8 , 741 Amazon . com , Inc . $AMZN Shares Bought by Tilia Fiduciary Partners Inc . ",
-     "url": "https://www.tickerreport.com/banking-finance/13624632/8741-amazon-com-inc-amzn-shares-bought-by-tilia-fiduciary-partners-inc.html",
-     "domain": "tickerreport.com",
-     "seen": "2026-10-18T10:30:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_69bc2009d6",
-   "entity_ids": [
-    "amazon"
-   ],
-   "first_seen": "2026-10-18T10:30:00Z",
-   "last_seen": "2026-10-18T10:30:00Z",
-   "headlines": [
-    {
-     "title": "Sacks & Associates LLC Acquires 5 , 046 Shares of Amazon . com , Inc . $AMZN",
-     "url": "https://www.themarketsdaily.com/2026/10/18/sacks-associates-llc-acquires-5046-shares-of-amazon-com-inc-amzn.html",
-     "domain": "themarketsdaily.com",
-     "seen": "2026-10-18T10:30:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_711269444a",
-   "entity_ids": [
-    "amazon"
-   ],
-   "first_seen": "2026-10-18T10:30:00Z",
-   "last_seen": "2026-10-18T10:30:00Z",
-   "headlines": [
-    {
-     "title": "Amazon . com , Inc . $AMZN Stock Acquired by Vertrix Wealth Management LLC",
-     "url": "https://www.dailypolitical.com/2026/10/18/amazon-com-inc-amzn-stock-acquired-by-vertrix-wealth-management-llc.html",
-     "domain": "dailypolitical.com",
-     "seen": "2026-10-18T10:30:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_db62e6b217",
-   "entity_ids": [
-    "microsoft"
-   ],
-   "first_seen": "2026-10-18T10:00:00Z",
-   "last_seen": "2026-10-18T10:00:00Z",
-   "headlines": [
-    {
-     "title": "NiSource announces long - term agreement with Microsoft expected to increase customer savings and support Indiana economic growth | Government",
-     "url": "http://www.postregister.com/businessreport/government/nisource-announces-long-term-agreement-with-microsoft-expected-to-increase-customer-savings-and-support-indiana/article_9725c69d-030e-5a68-a29a-f512dfee459c.html",
-     "domain": "postregister.com",
-     "seen": "2026-10-18T10:00:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_6007907a08",
-   "entity_ids": [
-    "nvidia",
-    "apple"
-   ],
-   "first_seen": "2026-10-18T09:00:00Z",
-   "last_seen": "2026-10-18T09:00:00Z",
-   "headlines": [
-    {
-     "title": "Apple , Nvidia e multimilionários financiam salão de baile de Trump com milhões de dólares",
-     "url": "https://sapo.pt/artigo/apple-nvidia-e-multimilionarios-financiam-salao-de-baile-de-trump-com-milhoes-de-dolares-6ad47d8b67f99269c8a5b8a6",
-     "domain": "sapo.pt",
-     "seen": "2026-10-18T09:00:00Z",
      "source": "gdelt"
     }
    ]
