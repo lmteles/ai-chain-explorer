@@ -1,7 +1,24 @@
 {
  "adapter": "news",
- "updated_at": "2026-12-04T21:12:42.377Z",
+ "updated_at": "2026-12-05T08:26:49.105Z",
  "clusters": [
+  {
+   "id": "c_0ed59169b3",
+   "entity_ids": [
+    "nvidia"
+   ],
+   "first_seen": "2026-12-04T11:00:00Z",
+   "last_seen": "2026-12-04T11:00:00Z",
+   "headlines": [
+    {
+     "title": "With Jensen Huang Back , Should You Buy Nvidia Before 2027 ? ",
+     "url": "https://www.fool.com/investing/2026/12/04/with-jensen-huang-back-should-you-buy-nvidia-before-2027/",
+     "domain": "fool.com",
+     "seen": "2026-12-04T11:00:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
   {
    "id": "c_47b6868cff",
    "entity_ids": [
@@ -3981,218 +3998,6 @@
      "url": "https://www.equitybulls.com/news/377334/allcargo-logistics-transforms-financial-processes-with-oracle-fusion-cloud-appli",
      "domain": "equitybulls.com",
      "seen": "2026-10-21T08:45:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_aea2550166",
-   "entity_ids": [
-    "softbank"
-   ],
-   "first_seen": "2026-10-16T21:15:00Z",
-   "last_seen": "2026-10-20T21:30:00Z",
-   "headlines": [
-    {
-     "title": "SoftBank weighs $18 billion acquisition of Allied Universal , Bloomberg News reports",
-     "url": "https://www.aol.com/articles/softbank-weighs-18-billion-acquisition-200431000.html",
-     "domain": "aol.com",
-     "seen": "2026-10-16T21:15:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank weighs $23 . 1b acquisition of Allied Universal , source says",
-     "url": "https://www.asiaone.com:443/money/softbank-weighs-231b-acquisition-allied-universal-source-says",
-     "domain": "asiaone.com",
-     "seen": "2026-10-17T04:30:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank considers $18 billion deal for Allied Universal",
-     "url": "http://www.parisguardian.com/news/279381514/softbank-considers-usd18-billion-deal-for-allied-universal",
-     "domain": "parisguardian.com",
-     "seen": "2026-10-20T19:45:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank considers $18 billion deal for Allied Universal",
-     "url": "http://www.asiabulletin.com/news/279381514/softbank-considers-usd18-billion-deal-for-allied-universal",
-     "domain": "asiabulletin.com",
-     "seen": "2026-10-20T19:45:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank considers $18 billion deal for Allied Universal",
-     "url": "http://www.sandiegosun.com/news/279381514/softbank-considers-usd18-billion-deal-for-allied-universal",
-     "domain": "sandiegosun.com",
-     "seen": "2026-10-20T20:00:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank considers $18 billion deal for Allied Universal",
-     "url": "http://www.zimbabwestar.com/news/279381514/softbank-considers-usd18-billion-deal-for-allied-universal",
-     "domain": "zimbabwestar.com",
-     "seen": "2026-10-20T20:30:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank considers $18 billion deal for Allied Universal",
-     "url": "http://www.utahindependent.com/news/279381514/softbank-considers-usd18-billion-deal-for-allied-universal",
-     "domain": "utahindependent.com",
-     "seen": "2026-10-20T20:30:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank considers $18 billion deal for Allied Universal",
-     "url": "http://www.memphissun.com/news/279381514/softbank-considers-usd18-billion-deal-for-allied-universal",
-     "domain": "memphissun.com",
-     "seen": "2026-10-20T20:45:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank considers $18 billion deal for Allied Universal",
-     "url": "http://www.mainemirror.com/news/279381514/softbank-considers-usd18-billion-deal-for-allied-universal",
-     "domain": "mainemirror.com",
-     "seen": "2026-10-20T20:45:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank considers $18 billion deal for Allied Universal",
-     "url": "http://www.pittsburghstar.com/news/279381514/softbank-considers-usd18-billion-deal-for-allied-universal",
-     "domain": "pittsburghstar.com",
-     "seen": "2026-10-20T20:45:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank considers $18 billion deal for Allied Universal",
-     "url": "http://www.bostonstar.com/news/279381514/softbank-considers-usd18-billion-deal-for-allied-universal",
-     "domain": "bostonstar.com",
-     "seen": "2026-10-20T20:45:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank considers $18 billion deal for Allied Universal",
-     "url": "http://www.brazilsun.com/news/279381514/softbank-considers-usd18-billion-deal-for-allied-universal",
-     "domain": "brazilsun.com",
-     "seen": "2026-10-20T21:00:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank considers $18 billion deal for Allied Universal",
-     "url": "http://www.californiatelegraph.com/news/279381514/softbank-considers-usd18-billion-deal-for-allied-universal",
-     "domain": "californiatelegraph.com",
-     "seen": "2026-10-20T21:00:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank considers $18 billion deal for Allied Universal",
-     "url": "http://www.oklahomastar.com/news/279381514/softbank-considers-usd18-billion-deal-for-allied-universal",
-     "domain": "oklahomastar.com",
-     "seen": "2026-10-20T21:15:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank considers $18 billion deal for Allied Universal",
-     "url": "http://www.ohiostandard.com/news/279381514/softbank-considers-usd18-billion-deal-for-allied-universal",
-     "domain": "ohiostandard.com",
-     "seen": "2026-10-20T21:15:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank considers $18 billion deal for Allied Universal",
-     "url": "http://www.trinidadtimes.com/news/279381514/softbank-considers-usd18-billion-deal-for-allied-universal",
-     "domain": "trinidadtimes.com",
-     "seen": "2026-10-20T21:15:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank considers $18 billion deal for Allied Universal",
-     "url": "http://www.malaysiasun.com/news/279381514/softbank-considers-usd18-billion-deal-for-allied-universal",
-     "domain": "malaysiasun.com",
-     "seen": "2026-10-20T21:15:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank eyes $18 billion Allied Universal acquisition",
-     "url": "http://www.laosnews.net/news/279381514/softbank-eyes-usd18-billion-allied-universal-acquisition",
-     "domain": "laosnews.net",
-     "seen": "2026-10-20T21:15:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank eyes $18 billion Allied Universal acquisition",
-     "url": "http://www.calcuttanews.net/news/279381514/softbank-eyes-usd18-billion-allied-universal-acquisition",
-     "domain": "calcuttanews.net",
-     "seen": "2026-10-20T21:30:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank eyes $18 billion Allied Universal acquisition",
-     "url": "http://www.australiannews.net/news/279381514/softbank-eyes-usd18-billion-allied-universal-acquisition",
-     "domain": "australiannews.net",
-     "seen": "2026-10-20T21:30:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank considers $18 billion deal for Allied Universal",
-     "url": "http://www.nigeriasun.com/news/279381514/softbank-considers-usd18-billion-deal-for-allied-universal",
-     "domain": "nigeriasun.com",
-     "seen": "2026-10-20T21:30:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank considers $18 billion deal for Allied Universal",
-     "url": "http://www.torontotelegraph.com/news/279381514/softbank-considers-usd18-billion-deal-for-allied-universal",
-     "domain": "torontotelegraph.com",
-     "seen": "2026-10-20T21:30:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank considers $18 billion deal for Allied Universal",
-     "url": "http://www.floridastatesman.com/news/279381514/softbank-considers-usd18-billion-deal-for-allied-universal",
-     "domain": "floridastatesman.com",
-     "seen": "2026-10-20T21:30:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "SoftBank considers $18 billion deal for Allied Universal",
-     "url": "http://www.russiaherald.com/news/279381514/softbank-considers-usd18-billion-deal-for-allied-universal",
-     "domain": "russiaherald.com",
-     "seen": "2026-10-20T21:30:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_7e591db33a",
-   "entity_ids": [
-    "anthropic"
-   ],
-   "first_seen": "2026-10-20T21:30:00Z",
-   "last_seen": "2026-10-20T21:30:00Z",
-   "headlines": [
-    {
-     "title": "Anthropic Has Set Aside 5 Percent for the Public . Give Kids a Stake . ",
-     "url": "https://www.aei.org/domestic-policy/anthropic-has-set-aside-5-percent-for-the-public-give-kids-a-stake/",
-     "domain": "aei.org",
-     "seen": "2026-10-20T21:30:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_17b7531226",
-   "entity_ids": [
-    "anthropic"
-   ],
-   "first_seen": "2026-10-20T21:30:00Z",
-   "last_seen": "2026-10-20T21:30:00Z",
-   "headlines": [
-    {
-     "title": "Anthropic备战IPO ： 半年亏$807亿 仍狂扩算力",
-     "url": "https://www.wenxuecity.com/news/2026/10/20/126811047.html",
-     "domain": "wenxuecity.com",
-     "seen": "2026-10-20T21:30:00Z",
      "source": "gdelt"
     }
    ]
