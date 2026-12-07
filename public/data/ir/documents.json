@@ -11,12 +11,12 @@
    {
     "name": "a3q26e_withguidancexfinal.htm",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26e_withguidancexfinal.htm",
-    "sha256": "8604b8ef2c437df74d91c3a26fe867960be29ad7af563cabb62082fe718c49fb"
+    "sha256": "01e331a0077286d82f151d1683f7e68b88ada4776eb7f57cd11541a758d0984f"
    },
    {
     "name": "a3q26presentatione.htm",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26presentatione.htm",
-    "sha256": "e4943bdddacd0fdb3a2b9c4a05c33b5f9239b65ce3552daa1cb6aa41947120a7"
+    "sha256": "3890c6fd72a19b16e3e8c66cc4226d56a70f21dc336d25de312a13c4c0d93abe"
    }
   ],
   "pages": [
@@ -82,7 +82,7 @@
    {
     "name": "tsm-20251231.htm",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
-    "sha256": "747088f1d74666a3d085e91061cd514e61d3f28920200a36173d1d95d5d841b2"
+    "sha256": "4af911ffaf2a9d698fc12208efda26628fd4f9327121113c4a16bd461cdc40e9"
    }
   ],
   "pages": []
@@ -99,7 +99,7 @@
    {
     "name": "pressreleasefinancialresul.htm",
     "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm",
-    "sha256": "e533265abd54c3c61e03bab17d8f7b1fd323727c2bf12615314f232aa502fe71"
+    "sha256": "1f0ec73a862f51d83feed53d3872a66e372e7026b4851103ba69ed4aa9086e85"
    }
   ],
   "pages": []
