@@ -1,6 +1,6 @@
 {
  "adapter": "sec",
- "fetched_at": "2026-12-06T15:38:10.881Z",
+ "fetched_at": "2026-12-08T18:20:49.655Z",
  "metrics": [
   {
    "id": "sec_oracle_capex_quarter_q32026",
@@ -6061,10 +6061,10 @@
   {
    "entity_id": "tesla",
    "form": "8-K",
-   "filed": "2026-12-04",
-   "report_date": "2026-12-03",
-   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm",
-   "accession": "0001628280-26-077324"
+   "filed": "2026-12-07",
+   "report_date": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+   "accession": "0001628280-26-077532"
   },
   {
    "entity_id": "tsmc",
