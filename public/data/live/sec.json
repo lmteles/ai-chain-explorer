@@ -1,6 +1,6 @@
 {
  "adapter": "sec",
- "fetched_at": "2026-12-08T18:20:49.655Z",
+ "fetched_at": "2026-12-09T20:53:46.920Z",
  "metrics": [
   {
    "id": "sec_oracle_capex_quarter_q32026",
@@ -5941,10 +5941,10 @@
   {
    "entity_id": "meta",
    "form": "8-K",
-   "filed": "2026-11-23",
-   "report_date": "2026-11-18",
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
-   "accession": "0001628280-26-075541"
+   "filed": "2026-12-08",
+   "report_date": "2026-12-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
+   "accession": "0001628280-26-077948"
   },
   {
    "entity_id": "nvidia",
@@ -6013,10 +6013,10 @@
   {
    "entity_id": "amd",
    "form": "8-K",
-   "filed": "2026-11-20",
-   "report_date": "2026-11-18",
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000218/amd-20261118.htm",
-   "accession": "0000002488-26-000218"
+   "filed": "2026-12-08",
+   "report_date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
+   "accession": "0000002488-26-000223"
   },
   {
    "entity_id": "apple",
