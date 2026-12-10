@@ -1,6 +1,6 @@
 {
  "adapter": "quotes",
- "fetched_at": "2026-12-09T21:20:55.224Z",
+ "fetched_at": "2026-12-10T09:47:57.283Z",
  "metrics": [
   {
    "id": "mkt_microsoft_market_cap",
@@ -40,7 +40,7 @@
    "id": "mkt_alphabet_market_cap",
    "entity_id": "alphabet",
    "key": "market_cap",
-   "value": 3433.57,
+   "value": 3433.03,
    "low": null,
    "high": null,
    "unit": "USD_bn",
@@ -91,7 +91,7 @@
    "id": "mkt_amd_market_cap",
    "entity_id": "amd",
    "key": "market_cap",
-   "value": 718.46,
+   "value": 718.11,
    "low": null,
    "high": null,
    "unit": "USD_bn",
@@ -102,7 +102,7 @@
    ],
    "confidence": "high",
    "as_of": "2026-12-09",
-   "note": "AMD at $438.06. For ADRs, the market cap of the underlying company in USD."
+   "note": "AMD at $437.85. For ADRs, the market cap of the underlying company in USD."
   },
   {
    "id": "mkt_apple_market_cap",
