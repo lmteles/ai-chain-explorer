@@ -1,6 +1,6 @@
 {
  "adapter": "sec",
- "fetched_at": "2026-12-09T20:53:46.920Z",
+ "fetched_at": "2026-12-10T22:38:14.458Z",
  "metrics": [
   {
    "id": "sec_oracle_capex_quarter_q32026",
@@ -466,94 +466,94 @@
    "note": "Sum of the last four discrete quarters (same basis, same currency)."
   },
   {
-   "id": "sec_nvidia_capex_quarter_q22026",
+   "id": "sec_nvidia_capex_quarter_q32026",
    "entity_id": "nvidia",
    "key": "capex_quarter",
-   "value": 2.677,
+   "value": 4.422,
    "low": null,
    "high": null,
    "unit": "USD_bn",
-   "period": "Q2 2026",
+   "period": "Q3 2026",
    "status": "filed",
    "source_ids": [
-    "sec_0001045810-26-000075",
-    "sec_0001045810-26-000052"
-   ],
-   "confidence": "high",
-   "as_of": "2026-08-26",
-   "note": "Cash capex (PaymentsToAcquireProductiveAssets), 3 months 2026-04-27 to 2026-07-26; derived: year-to-date minus prior year-to-date (cash-flow facts are cumulative). Excludes finance-lease additions."
-  },
-  {
-   "id": "sec_nvidia_operating_cash_flow_quarter_q22026",
-   "entity_id": "nvidia",
-   "key": "operating_cash_flow_quarter",
-   "value": 24.077,
-   "low": null,
-   "high": null,
-   "unit": "USD_bn",
-   "period": "Q2 2026",
-   "status": "filed",
-   "source_ids": [
-    "sec_0001045810-26-000075",
-    "sec_0001045810-26-000052"
-   ],
-   "confidence": "high",
-   "as_of": "2026-08-26",
-   "note": "3 months 2026-04-27 to 2026-07-26; derived: year-to-date minus prior year-to-date (cash-flow facts are cumulative)."
-  },
-  {
-   "id": "sec_nvidia_free_cash_flow_quarter_q22026",
-   "entity_id": "nvidia",
-   "key": "free_cash_flow_quarter",
-   "value": 21.4,
-   "low": null,
-   "high": null,
-   "unit": "USD_bn",
-   "period": "Q2 2026",
-   "status": "filed",
-   "source_ids": [
-    "sec_0001045810-26-000075",
-    "sec_0001045810-26-000052"
-   ],
-   "confidence": "high",
-   "as_of": "2026-08-26",
-   "note": "Operating cash flow minus cash capex, 3 months 2026-04-27 to 2026-07-26."
-  },
-  {
-   "id": "sec_nvidia_revenue_quarter_q22026",
-   "entity_id": "nvidia",
-   "key": "revenue_quarter",
-   "value": 96.221,
-   "low": null,
-   "high": null,
-   "unit": "USD_bn",
-   "period": "Q2 2026",
-   "status": "filed",
-   "source_ids": [
+    "sec_0001045810-26-000101",
     "sec_0001045810-26-000075"
    ],
    "confidence": "high",
-   "as_of": "2026-08-26",
-   "note": "Revenues, 3 months 2026-04-27 to 2026-07-26; as reported."
+   "as_of": "2026-12-09",
+   "note": "Cash capex (PaymentsToAcquireProductiveAssets), 3 months 2026-07-27 to 2026-10-25; derived: year-to-date minus prior year-to-date (cash-flow facts are cumulative). Excludes finance-lease additions."
   },
   {
-   "id": "sec_nvidia_revenue_ttm_q22026",
+   "id": "sec_nvidia_operating_cash_flow_quarter_q32026",
    "entity_id": "nvidia",
-   "key": "revenue_ttm",
-   "value": 302.969,
+   "key": "operating_cash_flow_quarter",
+   "value": 48.254,
    "low": null,
    "high": null,
    "unit": "USD_bn",
-   "period": "TTM to 2026-07-26",
+   "period": "Q3 2026",
    "status": "filed",
    "source_ids": [
-    "sec_0001045810-26-000075",
-    "sec_0001045810-26-000052",
-    "sec_0001045810-26-000021",
-    "sec_0001045810-25-000230"
+    "sec_0001045810-26-000101",
+    "sec_0001045810-26-000075"
    ],
    "confidence": "high",
-   "as_of": "2026-08-26",
+   "as_of": "2026-12-09",
+   "note": "3 months 2026-07-27 to 2026-10-25; derived: year-to-date minus prior year-to-date (cash-flow facts are cumulative)."
+  },
+  {
+   "id": "sec_nvidia_free_cash_flow_quarter_q32026",
+   "entity_id": "nvidia",
+   "key": "free_cash_flow_quarter",
+   "value": 43.832,
+   "low": null,
+   "high": null,
+   "unit": "USD_bn",
+   "period": "Q3 2026",
+   "status": "filed",
+   "source_ids": [
+    "sec_0001045810-26-000101",
+    "sec_0001045810-26-000075"
+   ],
+   "confidence": "high",
+   "as_of": "2026-12-09",
+   "note": "Operating cash flow minus cash capex, 3 months 2026-07-27 to 2026-10-25."
+  },
+  {
+   "id": "sec_nvidia_revenue_quarter_q32026",
+   "entity_id": "nvidia",
+   "key": "revenue_quarter",
+   "value": 115.844,
+   "low": null,
+   "high": null,
+   "unit": "USD_bn",
+   "period": "Q3 2026",
+   "status": "filed",
+   "source_ids": [
+    "sec_0001045810-26-000101"
+   ],
+   "confidence": "high",
+   "as_of": "2026-12-09",
+   "note": "Revenues, 3 months 2026-07-27 to 2026-10-25; as reported."
+  },
+  {
+   "id": "sec_nvidia_revenue_ttm_q32026",
+   "entity_id": "nvidia",
+   "key": "revenue_ttm",
+   "value": 361.807,
+   "low": null,
+   "high": null,
+   "unit": "USD_bn",
+   "period": "TTM to 2026-10-25",
+   "status": "filed",
+   "source_ids": [
+    "sec_0001045810-26-000101",
+    "sec_0001045810-26-000075",
+    "sec_0001045810-26-000052",
+    "sec_0001045810-26-000021"
+   ],
+   "confidence": "high",
+   "as_of": "2026-12-09",
    "note": "Sum of the last four discrete quarters (same basis, same currency)."
   },
   {
@@ -1167,6 +1167,15 @@
    "reliability": "primary"
   },
   {
+   "id": "sec_0001045810-26-000101",
+   "publisher": "SEC 10-Q 2026-12-09",
+   "title": "Nvidia 10-Q, SEC EDGAR accession 0001045810-26-000101",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm",
+   "published": "2026-12-09",
+   "kind": "filing",
+   "reliability": "primary"
+  },
+  {
    "id": "sec_0001045810-26-000075",
    "publisher": "SEC 10-Q 2026-08-26",
    "title": "Nvidia 10-Q, SEC EDGAR accession 0001045810-26-000075",
@@ -1199,15 +1208,6 @@
    "title": "Nvidia 10-Q, SEC EDGAR accession 0001045810-25-000230",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.htm",
    "published": "2025-11-19",
-   "kind": "filing",
-   "reliability": "primary"
-  },
-  {
-   "id": "sec_0001045810-25-000209",
-   "publisher": "SEC 10-Q 2025-08-27",
-   "title": "Nvidia 10-Q, SEC EDGAR accession 0001045810-25-000209",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/0001045810-25-000209-index.htm",
-   "published": "2025-08-27",
    "kind": "filing",
    "reliability": "primary"
   },
@@ -3645,6 +3645,20 @@
    "derived": true
   },
   {
+   "id": "sec_nvidia_capex_quarter_q32026",
+   "entity_id": "nvidia",
+   "key": "capex_quarter",
+   "period": "Q3 2026",
+   "end": "2026-10-25",
+   "value": 4.422,
+   "unit": "USD_bn",
+   "source_ids": [
+    "sec_0001045810-26-000101",
+    "sec_0001045810-26-000075"
+   ],
+   "derived": true
+  },
+  {
    "id": "sec_nvidia_capex_quarter_q22026",
    "entity_id": "nvidia",
    "key": "capex_quarter",
@@ -3681,7 +3695,7 @@
    "unit": "USD_bn",
    "source_ids": [
     "sec_0001045810-26-000021",
-    "sec_0001045810-25-000230"
+    "sec_0001045810-26-000101"
    ],
    "derived": true
   },
@@ -3694,7 +3708,7 @@
    "value": 1.636,
    "unit": "USD_bn",
    "source_ids": [
-    "sec_0001045810-25-000230",
+    "sec_0001045810-26-000101",
     "sec_0001045810-26-000075"
    ],
    "derived": true
@@ -3741,16 +3755,16 @@
    "derived": true
   },
   {
-   "id": "sec_nvidia_capex_quarter_q32024",
+   "id": "sec_nvidia_operating_cash_flow_quarter_q32026",
    "entity_id": "nvidia",
-   "key": "capex_quarter",
-   "period": "Q3 2024",
-   "end": "2024-10-27",
-   "value": 0.813,
+   "key": "operating_cash_flow_quarter",
+   "period": "Q3 2026",
+   "end": "2026-10-25",
+   "value": 48.254,
    "unit": "USD_bn",
    "source_ids": [
-    "sec_0001045810-25-000230",
-    "sec_0001045810-25-000209"
+    "sec_0001045810-26-000101",
+    "sec_0001045810-26-000075"
    ],
    "derived": true
   },
@@ -3791,7 +3805,7 @@
    "unit": "USD_bn",
    "source_ids": [
     "sec_0001045810-26-000021",
-    "sec_0001045810-25-000230"
+    "sec_0001045810-26-000101"
    ],
    "derived": true
   },
@@ -3804,7 +3818,7 @@
    "value": 23.751,
    "unit": "USD_bn",
    "source_ids": [
-    "sec_0001045810-25-000230",
+    "sec_0001045810-26-000101",
     "sec_0001045810-26-000075"
    ],
    "derived": true
@@ -3851,16 +3865,16 @@
    "derived": true
   },
   {
-   "id": "sec_nvidia_operating_cash_flow_quarter_q32024",
+   "id": "sec_nvidia_free_cash_flow_quarter_q32026",
    "entity_id": "nvidia",
-   "key": "operating_cash_flow_quarter",
-   "period": "Q3 2024",
-   "end": "2024-10-27",
-   "value": 17.627,
+   "key": "free_cash_flow_quarter",
+   "period": "Q3 2026",
+   "end": "2026-10-25",
+   "value": 43.832,
    "unit": "USD_bn",
    "source_ids": [
-    "sec_0001045810-25-000230",
-    "sec_0001045810-25-000209"
+    "sec_0001045810-26-000101",
+    "sec_0001045810-26-000075"
    ],
    "derived": true
   },
@@ -3901,7 +3915,7 @@
    "unit": "USD_bn",
    "source_ids": [
     "sec_0001045810-26-000021",
-    "sec_0001045810-25-000230"
+    "sec_0001045810-26-000101"
    ],
    "derived": true
   },
@@ -3914,7 +3928,7 @@
    "value": 22.115,
    "unit": "USD_bn",
    "source_ids": [
-    "sec_0001045810-25-000230",
+    "sec_0001045810-26-000101",
     "sec_0001045810-26-000075"
    ],
    "derived": true
@@ -3961,18 +3975,17 @@
    "derived": true
   },
   {
-   "id": "sec_nvidia_free_cash_flow_quarter_q32024",
+   "id": "sec_nvidia_revenue_quarter_q32026",
    "entity_id": "nvidia",
-   "key": "free_cash_flow_quarter",
-   "period": "Q3 2024",
-   "end": "2024-10-27",
-   "value": 16.814,
+   "key": "revenue_quarter",
+   "period": "Q3 2026",
+   "end": "2026-10-25",
+   "value": 115.844,
    "unit": "USD_bn",
    "source_ids": [
-    "sec_0001045810-25-000230",
-    "sec_0001045810-25-000209"
+    "sec_0001045810-26-000101"
    ],
-   "derived": true
+   "derived": false
   },
   {
    "id": "sec_nvidia_revenue_quarter_q22026",
@@ -4010,7 +4023,7 @@
    "unit": "USD_bn",
    "source_ids": [
     "sec_0001045810-26-000021",
-    "sec_0001045810-25-000230"
+    "sec_0001045810-26-000101"
    ],
    "derived": true
   },
@@ -4023,7 +4036,7 @@
    "value": 57.006,
    "unit": "USD_bn",
    "source_ids": [
-    "sec_0001045810-25-000230"
+    "sec_0001045810-26-000101"
    ],
    "derived": false
   },
@@ -4066,19 +4079,6 @@
     "sec_0001045810-25-000230"
    ],
    "derived": true
-  },
-  {
-   "id": "sec_nvidia_revenue_quarter_q32024",
-   "entity_id": "nvidia",
-   "key": "revenue_quarter",
-   "period": "Q3 2024",
-   "end": "2024-10-27",
-   "value": 35.082,
-   "unit": "USD_bn",
-   "source_ids": [
-    "sec_0001045810-25-000230"
-   ],
-   "derived": false
   },
   {
    "id": "sec_broadcom_capex_quarter_q22026",
@@ -5869,10 +5869,10 @@
   {
    "entity_id": "microsoft",
    "form": "8-K",
-   "filed": "2026-11-05",
-   "report_date": "2026-11-04",
-   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526448357/d177209d8k.htm",
-   "accession": "0001193125-26-448357"
+   "filed": "2026-12-09",
+   "report_date": "2026-12-08",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+   "accession": "0001193125-26-492053"
   },
   {
    "entity_id": "amazon",
@@ -5957,18 +5957,18 @@
   {
    "entity_id": "nvidia",
    "form": "10-Q",
-   "filed": "2026-08-26",
-   "report_date": "2026-07-26",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
-   "accession": "0001045810-26-000075"
+   "filed": "2026-12-09",
+   "report_date": "2026-10-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "accession": "0001045810-26-000101"
   },
   {
    "entity_id": "nvidia",
    "form": "8-K",
-   "filed": "2026-11-23",
-   "report_date": "2026-11-22",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
-   "accession": "0001045810-26-000090"
+   "filed": "2026-12-09",
+   "report_date": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+   "accession": "0001045810-26-000100"
   },
   {
    "entity_id": "broadcom",
@@ -5989,10 +5989,10 @@
   {
    "entity_id": "broadcom",
    "form": "8-K",
-   "filed": "2026-10-27",
-   "report_date": "2026-10-26",
-   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm",
-   "accession": "0001193125-26-434271"
+   "filed": "2026-12-09",
+   "report_date": "2026-12-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+   "accession": "0001730168-26-000089"
   },
   {
    "entity_id": "amd",
@@ -6077,10 +6077,10 @@
   {
    "entity_id": "tsmc",
    "form": "6-K",
-   "filed": "2026-11-25",
-   "report_date": "2026-11-25",
-   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/tsm-dividendadjustmentx202.htm",
-   "accession": "0001046179-26-000807"
+   "filed": "2026-12-10",
+   "report_date": "2026-11-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
+   "accession": "0001046179-26-000870"
   },
   {
    "entity_id": "asml",
