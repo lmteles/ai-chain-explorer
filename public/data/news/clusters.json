@@ -1,7 +1,24 @@
 {
  "adapter": "news",
- "updated_at": "2026-12-09T12:00:13.705Z",
+ "updated_at": "2026-12-10T03:40:24.574Z",
  "clusters": [
+  {
+   "id": "c_550e879ddd",
+   "entity_ids": [
+    "openai"
+   ],
+   "first_seen": "2026-12-09T18:00:00.000Z",
+   "last_seen": "2026-12-09T18:00:00.000Z",
+   "headlines": [
+    {
+     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+     "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+     "domain": "openai.com",
+     "seen": "2026-12-09T18:00:00.000Z",
+     "source": "rss"
+    }
+   ]
+  },
   {
    "id": "c_0ed59169b3",
    "entity_ids": [
