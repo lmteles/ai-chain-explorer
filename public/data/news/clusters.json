@@ -1,7 +1,125 @@
 {
  "adapter": "news",
- "updated_at": "2026-12-10T03:40:24.574Z",
+ "updated_at": "2026-12-10T23:33:08.166Z",
  "clusters": [
+  {
+   "id": "c_9cc7fa4ee0",
+   "entity_ids": [
+    "broadcom",
+    "nvidia",
+    "amd"
+   ],
+   "first_seen": "2026-11-28T18:15:00Z",
+   "last_seen": "2026-12-10T15:00:00Z",
+   "headlines": [
+    {
+     "title": "Broadcom vs . Intel : Which Technology Stock Is a Better Buy for 2027 ? ",
+     "url": "https://www.fool.com/coverage/better-buy/2026/11/28/broadcom-vs-intel-which-technology-stock-is-a-better-buy-for-2027/",
+     "domain": "fool.com",
+     "seen": "2026-11-28T18:15:00Z",
+     "source": "gdelt"
+    },
+    {
+     "title": "Broadcom vs . Intel : Which Technology Stock Is a Better Buy for 2027 ? ",
+     "url": "https://www.fool.com/coverage/better-buy/2026/11/28/broadcom-vs-intel-which-technology-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
+     "domain": "fool.com",
+     "seen": "2026-11-28T19:15:00Z",
+     "source": "gdelt"
+    },
+    {
+     "title": "AMD , Broadcom , or Nvidia : Which AI Chip Stock Is the Best Buy for 2027 ? ",
+     "url": "https://www.fool.com/investing/2026/12/09/amd-broadcom-or-nvidia-which-ai-chip-stock-is-the-best-buy-for-2027/",
+     "domain": "fool.com",
+     "seen": "2026-12-10T15:00:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_b04103a06d",
+   "entity_ids": [
+    "amazon"
+   ],
+   "first_seen": "2026-12-10T15:00:00Z",
+   "last_seen": "2026-12-10T15:00:00Z",
+   "headlines": [
+    {
+     "title": "NYC Delivery Protection Act : Mamdani , City Council reach deal on Amazon delivery regulations",
+     "url": "https://abc7ny.com/post/nyc-delivery-protection-act-mamdani-city-council-reach-deal-amazon-regulations/20141456/",
+     "domain": "abc7ny.com",
+     "seen": "2026-12-10T15:00:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_2b055b9caa",
+   "entity_ids": [
+    "broadcom"
+   ],
+   "first_seen": "2026-12-10T15:00:00Z",
+   "last_seen": "2026-12-10T15:00:00Z",
+   "headlines": [
+    {
+     "title": "Broadcom CEO Hock Tan Just Delivered Great News for AI Investors",
+     "url": "https://www.fool.com/investing/2026/12/10/broadcom-ceo-hock-tan-just-delivered-great-news-for-ai-investors/",
+     "domain": "fool.com",
+     "seen": "2026-12-10T15:00:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_494a478c90",
+   "entity_ids": [
+    "openai"
+   ],
+   "first_seen": "2026-12-09T23:45:00Z",
+   "last_seen": "2026-12-09T23:45:00Z",
+   "headlines": [
+    {
+     "title": "Izzy Englander $97B hedge fund inks OpenAI deal",
+     "url": "https://nypost.com/2026/12/09/business/izzy-englanders-97b-hedge-fund-inks-openai-deal/",
+     "domain": "nypost.com",
+     "seen": "2026-12-09T23:45:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_c01b8b5faa",
+   "entity_ids": [
+    "amazon"
+   ],
+   "first_seen": "2026-12-09T23:45:00Z",
+   "last_seen": "2026-12-09T23:45:00Z",
+   "headlines": [
+    {
+     "title": "Kai Cenat Takes His Talents to Amazon in Major Multi - Year Deal",
+     "url": "https://1077thebounce.com/2026/12/09/kai-cenat-takes-his-talents-to-amazon-in-major-multi-year-deal/",
+     "domain": "1077thebounce.com",
+     "seen": "2026-12-09T23:45:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_5bfe727031",
+   "entity_ids": [
+    "openai"
+   ],
+   "first_seen": "2026-12-09T23:45:00Z",
+   "last_seen": "2026-12-09T23:45:00Z",
+   "headlines": [
+    {
+     "title": "OpenAI commits $50M community fund for Eastland County amid data center talks",
+     "url": "https://ktxs.com/news/local/openai-commits-50m-community-fund-for-eastland-county-amid-data-center-talks",
+     "domain": "ktxs.com",
+     "seen": "2026-12-09T23:45:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
   {
    "id": "c_550e879ddd",
    "entity_ids": [
@@ -404,30 +522,6 @@
     {
      "title": "Alphabet Stock Is Near a 52 - Week Low . Here Why Id Buy the Dip . ",
      "url": "https://www.fool.com/investing/2026/11/28/alphabet-stock-near-52-week-low-why-i-d-buy-the-dip/?source=iedfolrf0000001",
-     "domain": "fool.com",
-     "seen": "2026-11-28T19:15:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_9cc7fa4ee0",
-   "entity_ids": [
-    "broadcom"
-   ],
-   "first_seen": "2026-11-28T18:15:00Z",
-   "last_seen": "2026-11-28T19:15:00Z",
-   "headlines": [
-    {
-     "title": "Broadcom vs . Intel : Which Technology Stock Is a Better Buy for 2027 ? ",
-     "url": "https://www.fool.com/coverage/better-buy/2026/11/28/broadcom-vs-intel-which-technology-stock-is-a-better-buy-for-2027/",
-     "domain": "fool.com",
-     "seen": "2026-11-28T18:15:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "Broadcom vs . Intel : Which Technology Stock Is a Better Buy for 2027 ? ",
-     "url": "https://www.fool.com/coverage/better-buy/2026/11/28/broadcom-vs-intel-which-technology-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
      "domain": "fool.com",
      "seen": "2026-11-28T19:15:00Z",
      "source": "gdelt"
@@ -2400,23 +2494,6 @@
      "url": "https://openai.com/index/oracle-apps-in-chatgpt",
      "domain": "openai.com",
      "seen": "2026-10-27T07:00:00.000Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "c_8f2f08b6e1",
-   "entity_ids": [
-    "openai"
-   ],
-   "first_seen": "2026-10-26T07:00:00.000Z",
-   "last_seen": "2026-10-26T07:00:00.000Z",
-   "headlines": [
-    {
-     "title": "How Ultrafast cut incident investigation from hours to minutes at OpenAI",
-     "url": "https://openai.com/index/openai-cut-incident-investigation",
-     "domain": "openai.com",
-     "seen": "2026-10-26T07:00:00.000Z",
      "source": "rss"
     }
    ]
