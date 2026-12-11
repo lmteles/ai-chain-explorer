@@ -1,6 +1,6 @@
 {
  "adapter": "news",
- "updated_at": "2026-12-10T23:33:08.166Z",
+ "updated_at": "2026-12-11T15:48:21.074Z",
  "clusters": [
   {
    "id": "c_9cc7fa4ee0",
@@ -2476,24 +2476,6 @@
      "url": "https://nvidianews.nvidia.com/news/nvidia-and-oracle-expand-nvidia-vera-rubin-to-multi-gigawatt-scale-and-bring-nvidia-vera-cpu-to-oracle-cloud-infrastructure",
      "domain": "nvidianews.nvidia.com",
      "seen": "2026-10-27T16:00:00.000Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "c_a3a879144b",
-   "entity_ids": [
-    "openai",
-    "oracle"
-   ],
-   "first_seen": "2026-10-27T07:00:00.000Z",
-   "last_seen": "2026-10-27T07:00:00.000Z",
-   "headlines": [
-    {
-     "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
-     "url": "https://openai.com/index/oracle-apps-in-chatgpt",
-     "domain": "openai.com",
-     "seen": "2026-10-27T07:00:00.000Z",
      "source": "rss"
     }
    ]
