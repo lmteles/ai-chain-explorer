@@ -1,6 +1,6 @@
 {
  "adapter": "news",
- "updated_at": "2026-12-11T15:48:21.074Z",
+ "updated_at": "2026-12-12T09:55:46.925Z",
  "clusters": [
   {
    "id": "c_9cc7fa4ee0",
@@ -2458,24 +2458,6 @@
      "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
      "domain": "openai.com",
      "seen": "2026-10-28T13:15:00.000Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "c_6cf6ca1928",
-   "entity_ids": [
-    "oracle",
-    "nvidia"
-   ],
-   "first_seen": "2026-10-27T16:00:00.000Z",
-   "last_seen": "2026-10-27T16:00:00.000Z",
-   "headlines": [
-    {
-     "title": "NVIDIA and Oracle Expand NVIDIA Vera Rubin to Multi-Gigawatt Scale and Bring NVIDIA Vera CPU to Oracle Cloud Infrastructure",
-     "url": "https://nvidianews.nvidia.com/news/nvidia-and-oracle-expand-nvidia-vera-rubin-to-multi-gigawatt-scale-and-bring-nvidia-vera-cpu-to-oracle-cloud-infrastructure",
-     "domain": "nvidianews.nvidia.com",
-     "seen": "2026-10-27T16:00:00.000Z",
      "source": "rss"
     }
    ]
