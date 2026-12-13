@@ -1,6 +1,6 @@
 {
  "adapter": "news",
- "updated_at": "2026-12-13T04:55:01.124Z",
+ "updated_at": "2026-12-13T22:17:55.444Z",
  "clusters": [
   {
    "id": "c_9cc7fa4ee0",
@@ -2373,23 +2373,6 @@
      "url": "https://openai.com/index/openai-to-acquire-pierre",
      "domain": "openai.com",
      "seen": "2026-11-04T14:30:00.000Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "c_589b6ae4a1",
-   "entity_ids": [
-    "meta"
-   ],
-   "first_seen": "2026-10-29T17:00:36.000Z",
-   "last_seen": "2026-10-29T17:00:36.000Z",
-   "headlines": [
-    {
-     "title": "The Future Is for Everyone: Meta and CNIB Partner to Support Canadians Who Are Blind, Deafblind or Have Low Vision",
-     "url": "https://about.fb.com/news/2026/10/the-future-is-for-everyone-meta-and-cnib-partner-to-support-canadians-who-are-blind-deafblind-or-have-low-vision/",
-     "domain": "about.fb.com",
-     "seen": "2026-10-29T17:00:36.000Z",
      "source": "rss"
     }
    ]
