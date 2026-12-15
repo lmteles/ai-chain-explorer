@@ -3357,5 +3357,18 @@
       "tsmc: no us-gaap facts (IFRS filer); figures come from investor materials in M5",
       "asml: capex=none ocf=none revenue=none"
     ]
+  },
+  {
+    "adapter": "ir",
+    "started_at": "2026-12-15T03:27:59.460Z",
+    "finished_at": "2026-12-15T03:28:01.899Z",
+    "status": "ok",
+    "rows": 3,
+    "errors": [],
+    "notes": [
+      "tsmc-results-2026-09-30: a3q26e_withguidancexfinal.htm sha256 6c668ba9c841…, a3q26presentatione.htm sha256 70d5c1255237…",
+      "tsmc-20f-2025-12-31: tsm-20251231.htm sha256 335bc3f4d7dc…",
+      "asml-results-2026-09-27: pressreleasefinancialresul.htm sha256 a06f33d37ea8…"
+    ]
   }
 ]
