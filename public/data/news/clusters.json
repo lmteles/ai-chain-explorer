@@ -1,7 +1,31 @@
 {
  "adapter": "news",
- "updated_at": "2026-12-16T08:50:50.184Z",
+ "updated_at": "2026-12-16T21:24:38.213Z",
  "clusters": [
+  {
+   "id": "c_7426484b3e",
+   "entity_ids": [
+    "tsmc"
+   ],
+   "first_seen": "2026-12-16T05:30:00Z",
+   "last_seen": "2026-12-16T07:30:00Z",
+   "headlines": [
+    {
+     "title": "TSMC picks Texas for new $22 . 6 billion chip campus , governor says",
+     "url": "https://www.aol.com/articles/tsmc-picks-texas-22-6-032253000.html",
+     "domain": "aol.com",
+     "seen": "2026-12-16T05:30:00Z",
+     "source": "gdelt"
+    },
+    {
+     "title": "TSMC to invest $22 . 6 billion in semiconductor manufacturing campus in Texas",
+     "url": "https://www.thehindubusinessline.com/info-tech/tsmc-selects-texas-for-226-billion-semiconductor-manufacturing-campus/article71820871.ece",
+     "domain": "thehindubusinessline.com",
+     "seen": "2026-12-16T07:30:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
   {
    "id": "c_9cc7fa4ee0",
    "entity_ids": [
