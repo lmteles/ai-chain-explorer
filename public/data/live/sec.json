@@ -1,111 +1,114 @@
 {
  "adapter": "sec",
- "fetched_at": "2026-12-15T01:36:52.759Z",
+ "fetched_at": "2026-12-16T02:18:07.563Z",
  "metrics": [
   {
-   "id": "sec_oracle_capex_quarter_q32026",
+   "id": "sec_oracle_capex_quarter_q42026",
    "entity_id": "oracle",
    "key": "capex_quarter",
-   "value": 28.499,
+   "value": 30.825,
    "low": null,
    "high": null,
    "unit": "USD_bn",
-   "period": "Q3 2026",
+   "period": "Q4 2026",
    "status": "filed",
    "source_ids": [
+    "sec_0001193125-26-497485",
     "sec_0001193125-26-389274"
    ],
    "confidence": "high",
-   "as_of": "2026-09-11",
-   "note": "Cash capex (PaymentsToAcquirePropertyPlantAndEquipment), 3 months 2026-06-01 to 2026-08-31; as reported. Excludes finance-lease additions."
+   "as_of": "2026-12-15",
+   "note": "Cash capex (PaymentsToAcquirePropertyPlantAndEquipment), 3 months 2026-09-01 to 2026-11-30; derived: year-to-date minus prior year-to-date (cash-flow facts are cumulative). Excludes finance-lease additions."
   },
   {
-   "id": "sec_oracle_operating_cash_flow_quarter_q32026",
+   "id": "sec_oracle_operating_cash_flow_quarter_q42026",
    "entity_id": "oracle",
    "key": "operating_cash_flow_quarter",
-   "value": 23.103,
+   "value": 6.407,
    "low": null,
    "high": null,
    "unit": "USD_bn",
-   "period": "Q3 2026",
+   "period": "Q4 2026",
    "status": "filed",
    "source_ids": [
+    "sec_0001193125-26-497485",
     "sec_0001193125-26-389274"
    ],
    "confidence": "high",
-   "as_of": "2026-09-11",
-   "note": "3 months 2026-06-01 to 2026-08-31; as reported."
+   "as_of": "2026-12-15",
+   "note": "3 months 2026-09-01 to 2026-11-30; derived: year-to-date minus prior year-to-date (cash-flow facts are cumulative)."
   },
   {
-   "id": "sec_oracle_free_cash_flow_quarter_q32026",
+   "id": "sec_oracle_free_cash_flow_quarter_q42026",
    "entity_id": "oracle",
    "key": "free_cash_flow_quarter",
-   "value": -5.396,
+   "value": -24.418,
    "low": null,
    "high": null,
    "unit": "USD_bn",
-   "period": "Q3 2026",
+   "period": "Q4 2026",
    "status": "filed",
    "source_ids": [
+    "sec_0001193125-26-497485",
     "sec_0001193125-26-389274"
    ],
    "confidence": "high",
-   "as_of": "2026-09-11",
-   "note": "Operating cash flow minus cash capex, 3 months 2026-06-01 to 2026-08-31."
+   "as_of": "2026-12-15",
+   "note": "Operating cash flow minus cash capex, 3 months 2026-09-01 to 2026-11-30."
   },
   {
-   "id": "sec_oracle_revenue_quarter_q32026",
+   "id": "sec_oracle_revenue_quarter_q42026",
    "entity_id": "oracle",
    "key": "revenue_quarter",
-   "value": 19.345,
+   "value": 22.089,
    "low": null,
    "high": null,
    "unit": "USD_bn",
-   "period": "Q3 2026",
+   "period": "Q4 2026",
    "status": "filed",
    "source_ids": [
-    "sec_0001193125-26-389274"
+    "sec_0001193125-26-497485"
    ],
    "confidence": "high",
-   "as_of": "2026-09-11",
-   "note": "RevenueFromContractWithCustomerExcludingAssessedTax, 3 months 2026-06-01 to 2026-08-31; as reported."
+   "as_of": "2026-12-15",
+   "note": "RevenueFromContractWithCustomerExcludingAssessedTax, 3 months 2026-09-01 to 2026-11-30; as reported."
   },
   {
-   "id": "sec_oracle_revenue_ttm_q32026",
+   "id": "sec_oracle_revenue_ttm_q42026",
    "entity_id": "oracle",
    "key": "revenue_ttm",
-   "value": 71.777,
+   "value": 77.808,
    "low": null,
    "high": null,
    "unit": "USD_bn",
-   "period": "TTM to 2026-08-31",
+   "period": "TTM to 2026-11-30",
    "status": "filed",
    "source_ids": [
+    "sec_0001193125-26-497485",
     "sec_0001193125-26-389274",
     "sec_0001193125-26-277521",
-    "sec_0001193125-26-101045",
-    "sec_0001193125-25-315925"
+    "sec_0001193125-26-101045"
    ],
    "confidence": "high",
-   "as_of": "2026-09-11",
+   "as_of": "2026-12-15",
    "note": "Sum of the last four discrete quarters (same basis, same currency)."
   },
   {
-   "id": "sec_oracle_rpo_q32026",
+   "id": "sec_oracle_rpo_q42026",
    "entity_id": "oracle",
    "key": "rpo",
-   "value": 664,
+   "value": 638,
    "low": null,
    "high": null,
    "unit": "USD_bn",
-   "period": "Q3 2026",
+   "period": "Q4 2026",
    "status": "filed",
    "source_ids": [
-    "sec_0001193125-26-389274"
+    "sec_0001193125-26-497485"
    ],
    "confidence": "high",
-   "as_of": "2026-09-11",
-   "note": "Remaining performance obligations at 2026-08-31 (RevenueRemainingPerformanceObligation)."
+   "as_of": "2026-12-15",
+   "note": "Remaining performance obligations at 2026-11-30 (RevenueRemainingPerformanceObligation)."
   },
   {
    "id": "sec_microsoft_capex_quarter_q32026",
@@ -924,6 +927,15 @@
  ],
  "sources": [
   {
+   "id": "sec_0001193125-26-497485",
+   "publisher": "SEC 10-Q 2026-12-15",
+   "title": "Oracle 10-Q, SEC EDGAR accession 0001193125-26-497485",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/0001193125-26-497485-index.htm",
+   "published": "2026-12-15",
+   "kind": "filing",
+   "reliability": "primary"
+  },
+  {
    "id": "sec_0001193125-26-389274",
    "publisher": "SEC 10-Q 2026-09-11",
    "title": "Oracle 10-Q, SEC EDGAR accession 0001193125-26-389274",
@@ -983,15 +995,6 @@
    "title": "Oracle 10-Q, SEC EDGAR accession 0000950170-25-037143",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017025037143/0000950170-25-037143-index.htm",
    "published": "2025-03-11",
-   "kind": "filing",
-   "reliability": "primary"
-  },
-  {
-   "id": "sec_0000950170-24-134973",
-   "publisher": "SEC 10-Q 2024-12-10",
-   "title": "Oracle 10-Q, SEC EDGAR accession 0000950170-24-134973",
-   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017024134973/0000950170-24-134973-index.htm",
-   "published": "2024-12-10",
    "kind": "filing",
    "reliability": "primary"
   },
@@ -1385,6 +1388,20 @@
  ],
  "history": [
   {
+   "id": "sec_oracle_capex_quarter_q42026",
+   "entity_id": "oracle",
+   "key": "capex_quarter",
+   "period": "Q4 2026",
+   "end": "2026-11-30",
+   "value": 30.825,
+   "unit": "USD_bn",
+   "source_ids": [
+    "sec_0001193125-26-497485",
+    "sec_0001193125-26-389274"
+   ],
+   "derived": true
+  },
+  {
    "id": "sec_oracle_capex_quarter_q32026",
    "entity_id": "oracle",
    "key": "capex_quarter",
@@ -1421,7 +1438,7 @@
    "unit": "USD_bn",
    "source_ids": [
     "sec_0001193125-26-101045",
-    "sec_0001193125-25-315925"
+    "sec_0001193125-26-497485"
    ],
    "derived": true
   },
@@ -1434,7 +1451,7 @@
    "value": 12.033,
    "unit": "USD_bn",
    "source_ids": [
-    "sec_0001193125-25-315925",
+    "sec_0001193125-26-497485",
     "sec_0001193125-26-389274"
    ],
    "derived": true
@@ -1481,16 +1498,16 @@
    "derived": true
   },
   {
-   "id": "sec_oracle_capex_quarter_q42024",
+   "id": "sec_oracle_operating_cash_flow_quarter_q42026",
    "entity_id": "oracle",
-   "key": "capex_quarter",
-   "period": "Q4 2024",
-   "end": "2024-11-30",
-   "value": 3.97,
+   "key": "operating_cash_flow_quarter",
+   "period": "Q4 2026",
+   "end": "2026-11-30",
+   "value": 6.407,
    "unit": "USD_bn",
    "source_ids": [
-    "sec_0001193125-25-315925",
-    "sec_0001193125-25-200095"
+    "sec_0001193125-26-497485",
+    "sec_0001193125-26-389274"
    ],
    "derived": true
   },
@@ -1531,7 +1548,7 @@
    "unit": "USD_bn",
    "source_ids": [
     "sec_0001193125-26-101045",
-    "sec_0001193125-25-315925"
+    "sec_0001193125-26-497485"
    ],
    "derived": true
   },
@@ -1544,7 +1561,7 @@
    "value": 2.066,
    "unit": "USD_bn",
    "source_ids": [
-    "sec_0001193125-25-315925",
+    "sec_0001193125-26-497485",
     "sec_0001193125-26-389274"
    ],
    "derived": true
@@ -1591,16 +1608,16 @@
    "derived": true
   },
   {
-   "id": "sec_oracle_operating_cash_flow_quarter_q42024",
+   "id": "sec_oracle_free_cash_flow_quarter_q42026",
    "entity_id": "oracle",
-   "key": "operating_cash_flow_quarter",
-   "period": "Q4 2024",
-   "end": "2024-11-30",
-   "value": 1.304,
+   "key": "free_cash_flow_quarter",
+   "period": "Q4 2026",
+   "end": "2026-11-30",
+   "value": -24.418,
    "unit": "USD_bn",
    "source_ids": [
-    "sec_0001193125-25-315925",
-    "sec_0001193125-25-200095"
+    "sec_0001193125-26-497485",
+    "sec_0001193125-26-389274"
    ],
    "derived": true
   },
@@ -1641,7 +1658,7 @@
    "unit": "USD_bn",
    "source_ids": [
     "sec_0001193125-26-101045",
-    "sec_0001193125-25-315925"
+    "sec_0001193125-26-497485"
    ],
    "derived": true
   },
@@ -1654,7 +1671,7 @@
    "value": -9.967,
    "unit": "USD_bn",
    "source_ids": [
-    "sec_0001193125-25-315925",
+    "sec_0001193125-26-497485",
     "sec_0001193125-26-389274"
    ],
    "derived": true
@@ -1701,18 +1718,17 @@
    "derived": true
   },
   {
-   "id": "sec_oracle_free_cash_flow_quarter_q42024",
+   "id": "sec_oracle_revenue_quarter_q42026",
    "entity_id": "oracle",
-   "key": "free_cash_flow_quarter",
-   "period": "Q4 2024",
-   "end": "2024-11-30",
-   "value": -2.666,
+   "key": "revenue_quarter",
+   "period": "Q4 2026",
+   "end": "2026-11-30",
+   "value": 22.089,
    "unit": "USD_bn",
    "source_ids": [
-    "sec_0001193125-25-315925",
-    "sec_0001193125-25-200095"
+    "sec_0001193125-26-497485"
    ],
-   "derived": true
+   "derived": false
   },
   {
    "id": "sec_oracle_revenue_quarter_q32026",
@@ -1763,7 +1779,7 @@
    "value": 16.058,
    "unit": "USD_bn",
    "source_ids": [
-    "sec_0001193125-25-315925"
+    "sec_0001193125-26-497485"
    ],
    "derived": false
   },
@@ -1808,15 +1824,15 @@
    "derived": false
   },
   {
-   "id": "sec_oracle_revenue_quarter_q42024",
+   "id": "sec_oracle_rpo_q42026",
    "entity_id": "oracle",
-   "key": "revenue_quarter",
-   "period": "Q4 2024",
-   "end": "2024-11-30",
-   "value": 14.059,
+   "key": "rpo",
+   "period": "Q4 2026",
+   "end": "2026-11-30",
+   "value": 638,
    "unit": "USD_bn",
    "source_ids": [
-    "sec_0001193125-25-315925"
+    "sec_0001193125-26-497485"
    ],
    "derived": false
   },
@@ -1908,19 +1924,6 @@
    "unit": "USD_bn",
    "source_ids": [
     "sec_0000950170-25-037143"
-   ],
-   "derived": false
-  },
-  {
-   "id": "sec_oracle_rpo_q42024",
-   "entity_id": "oracle",
-   "key": "rpo",
-   "period": "Q4 2024",
-   "end": "2024-11-30",
-   "value": 97.3,
-   "unit": "USD_bn",
-   "source_ids": [
-    "sec_0000950170-24-134973"
    ],
    "derived": false
   },
@@ -5837,10 +5840,10 @@
   {
    "entity_id": "oracle",
    "form": "10-Q",
-   "filed": "2026-09-11",
-   "report_date": "2026-08-31",
-   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
-   "accession": "0001193125-26-389274"
+   "filed": "2026-12-15",
+   "report_date": "2026-11-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+   "accession": "0001193125-26-497485"
   },
   {
    "entity_id": "oracle",
