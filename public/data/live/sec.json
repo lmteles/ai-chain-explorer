@@ -1,6 +1,6 @@
 {
  "adapter": "sec",
- "fetched_at": "2026-12-16T02:18:07.563Z",
+ "fetched_at": "2026-12-16T17:12:45.563Z",
  "metrics": [
   {
    "id": "sec_oracle_capex_quarter_q42026",
@@ -6080,10 +6080,10 @@
   {
    "entity_id": "tsmc",
    "form": "6-K",
-   "filed": "2026-12-10",
-   "report_date": "2026-11-30",
-   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
-   "accession": "0001046179-26-000870"
+   "filed": "2026-12-16",
+   "report_date": "2026-12-16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm",
+   "accession": "0001046179-26-000876"
   },
   {
    "entity_id": "asml",
