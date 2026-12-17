@@ -1,7 +1,24 @@
 {
  "adapter": "news",
- "updated_at": "2026-12-17T13:48:41.105Z",
+ "updated_at": "2026-12-17T22:30:11.686Z",
  "clusters": [
+  {
+   "id": "c_839530fbda",
+   "entity_ids": [
+    "alphabet"
+   ],
+   "first_seen": "2026-12-17T17:00:00.000Z",
+   "last_seen": "2026-12-17T17:00:00.000Z",
+   "headlines": [
+    {
+     "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+     "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+     "domain": "blog.google",
+     "seen": "2026-12-17T17:00:00.000Z",
+     "source": "rss"
+    }
+   ]
+  },
   {
    "id": "c_7426484b3e",
    "entity_ids": [
