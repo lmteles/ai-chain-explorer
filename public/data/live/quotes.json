@@ -1,6 +1,6 @@
 {
  "adapter": "quotes",
- "fetched_at": "2026-12-17T06:09:02.861Z",
+ "fetched_at": "2026-12-17T13:27:05.045Z",
  "metrics": [
   {
    "id": "mkt_microsoft_market_cap",
@@ -40,7 +40,7 @@
    "id": "mkt_alphabet_market_cap",
    "entity_id": "alphabet",
    "key": "market_cap",
-   "value": 3231.64,
+   "value": 3231.74,
    "low": null,
    "high": null,
    "unit": "USD_bn",
@@ -74,7 +74,7 @@
    "id": "mkt_nvidia_market_cap",
    "entity_id": "nvidia",
    "key": "market_cap",
-   "value": 2971.05,
+   "value": 2958.72,
    "low": null,
    "high": null,
    "unit": "USD_bn",
