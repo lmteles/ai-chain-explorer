@@ -1,6 +1,6 @@
 {
  "adapter": "sec",
- "fetched_at": "2026-12-16T17:12:45.563Z",
+ "fetched_at": "2026-12-17T12:59:31.262Z",
  "metrics": [
   {
    "id": "sec_oracle_capex_quarter_q42026",
@@ -560,94 +560,95 @@
    "note": "Sum of the last four discrete quarters (same basis, same currency)."
   },
   {
-   "id": "sec_broadcom_capex_quarter_q22026",
+   "id": "sec_broadcom_capex_quarter_q32026",
    "entity_id": "broadcom",
    "key": "capex_quarter",
-   "value": 0.532,
+   "value": 0.945,
    "low": null,
    "high": null,
    "unit": "USD_bn",
-   "period": "Q2 2026",
+   "period": "Q3 2026",
    "status": "filed",
    "source_ids": [
-    "sec_0001730168-26-000080",
-    "sec_0001730168-26-000054"
-   ],
-   "confidence": "high",
-   "as_of": "2026-09-10",
-   "note": "Cash capex (PaymentsToAcquirePropertyPlantAndEquipment), 3 months 2026-05-04 to 2026-08-02; derived: year-to-date minus prior year-to-date (cash-flow facts are cumulative). Excludes finance-lease additions."
-  },
-  {
-   "id": "sec_broadcom_operating_cash_flow_quarter_q22026",
-   "entity_id": "broadcom",
-   "key": "operating_cash_flow_quarter",
-   "value": 14.197,
-   "low": null,
-   "high": null,
-   "unit": "USD_bn",
-   "period": "Q2 2026",
-   "status": "filed",
-   "source_ids": [
-    "sec_0001730168-26-000080",
-    "sec_0001730168-26-000054"
-   ],
-   "confidence": "high",
-   "as_of": "2026-09-10",
-   "note": "3 months 2026-05-04 to 2026-08-02; derived: year-to-date minus prior year-to-date (cash-flow facts are cumulative)."
-  },
-  {
-   "id": "sec_broadcom_free_cash_flow_quarter_q22026",
-   "entity_id": "broadcom",
-   "key": "free_cash_flow_quarter",
-   "value": 13.665,
-   "low": null,
-   "high": null,
-   "unit": "USD_bn",
-   "period": "Q2 2026",
-   "status": "filed",
-   "source_ids": [
-    "sec_0001730168-26-000080",
-    "sec_0001730168-26-000054"
-   ],
-   "confidence": "high",
-   "as_of": "2026-09-10",
-   "note": "Operating cash flow minus cash capex, 3 months 2026-05-04 to 2026-08-02."
-  },
-  {
-   "id": "sec_broadcom_revenue_quarter_q22026",
-   "entity_id": "broadcom",
-   "key": "revenue_quarter",
-   "value": 29.591,
-   "low": null,
-   "high": null,
-   "unit": "USD_bn",
-   "period": "Q2 2026",
-   "status": "filed",
-   "source_ids": [
+    "sec_0001730168-26-000094",
     "sec_0001730168-26-000080"
    ],
    "confidence": "high",
-   "as_of": "2026-09-10",
-   "note": "RevenueFromContractWithCustomerExcludingAssessedTax, 3 months 2026-05-04 to 2026-08-02; as reported."
+   "as_of": "2026-12-16",
+   "note": "Cash capex (PaymentsToAcquirePropertyPlantAndEquipment), 3 months 2026-08-03 to 2026-11-01; derived: year-to-date minus prior year-to-date (cash-flow facts are cumulative). Excludes finance-lease additions."
   },
   {
-   "id": "sec_broadcom_revenue_ttm_q22026",
+   "id": "sec_broadcom_operating_cash_flow_quarter_q32026",
    "entity_id": "broadcom",
-   "key": "revenue_ttm",
-   "value": 89.104,
+   "key": "operating_cash_flow_quarter",
+   "value": 14.289,
    "low": null,
    "high": null,
    "unit": "USD_bn",
-   "period": "TTM to 2026-08-02",
+   "period": "Q3 2026",
    "status": "filed",
    "source_ids": [
-    "sec_0001730168-26-000080",
-    "sec_0001730168-26-000054",
-    "sec_0001730168-26-000016",
-    "sec_0001730168-25-000121"
+    "sec_0001730168-26-000094",
+    "sec_0001730168-26-000080"
    ],
    "confidence": "high",
-   "as_of": "2026-09-10",
+   "as_of": "2026-12-16",
+   "note": "3 months 2026-08-03 to 2026-11-01; derived: year-to-date minus prior year-to-date (cash-flow facts are cumulative)."
+  },
+  {
+   "id": "sec_broadcom_free_cash_flow_quarter_q32026",
+   "entity_id": "broadcom",
+   "key": "free_cash_flow_quarter",
+   "value": 13.344,
+   "low": null,
+   "high": null,
+   "unit": "USD_bn",
+   "period": "Q3 2026",
+   "status": "filed",
+   "source_ids": [
+    "sec_0001730168-26-000094",
+    "sec_0001730168-26-000080"
+   ],
+   "confidence": "high",
+   "as_of": "2026-12-16",
+   "note": "Operating cash flow minus cash capex, 3 months 2026-08-03 to 2026-11-01."
+  },
+  {
+   "id": "sec_broadcom_revenue_quarter_q32026",
+   "entity_id": "broadcom",
+   "key": "revenue_quarter",
+   "value": 35.442,
+   "low": null,
+   "high": null,
+   "unit": "USD_bn",
+   "period": "Q3 2026",
+   "status": "filed",
+   "source_ids": [
+    "sec_0001730168-26-000094",
+    "sec_0001730168-26-000080"
+   ],
+   "confidence": "high",
+   "as_of": "2026-12-16",
+   "note": "RevenueFromContractWithCustomerExcludingAssessedTax, 3 months 2026-08-03 to 2026-11-01; derived: year-to-date minus prior year-to-date (cash-flow facts are cumulative)."
+  },
+  {
+   "id": "sec_broadcom_revenue_ttm_q32026",
+   "entity_id": "broadcom",
+   "key": "revenue_ttm",
+   "value": 106.531,
+   "low": null,
+   "high": null,
+   "unit": "USD_bn",
+   "period": "TTM to 2026-11-01",
+   "status": "filed",
+   "source_ids": [
+    "sec_0001730168-26-000094",
+    "sec_0001730168-26-000080",
+    "sec_0001730168-26-000054",
+    "sec_0001730168-26-000016"
+   ],
+   "confidence": "high",
+   "as_of": "2026-12-16",
    "note": "Sum of the last four discrete quarters (same basis, same currency)."
   },
   {
@@ -1215,6 +1216,15 @@
    "reliability": "primary"
   },
   {
+   "id": "sec_0001730168-26-000094",
+   "publisher": "SEC 10-K 2026-12-16",
+   "title": "Broadcom 10-K, SEC EDGAR accession 0001730168-26-000094",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm",
+   "published": "2026-12-16",
+   "kind": "filing",
+   "reliability": "primary"
+  },
+  {
    "id": "sec_0001730168-26-000080",
    "publisher": "SEC 10-Q 2026-09-10",
    "title": "Broadcom 10-Q, SEC EDGAR accession 0001730168-26-000080",
@@ -1238,24 +1248,6 @@
    "title": "Broadcom 10-Q, SEC EDGAR accession 0001730168-26-000016",
    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000016/0001730168-26-000016-index.htm",
    "published": "2026-03-11",
-   "kind": "filing",
-   "reliability": "primary"
-  },
-  {
-   "id": "sec_0001730168-25-000121",
-   "publisher": "SEC 10-K 2025-12-18",
-   "title": "Broadcom 10-K, SEC EDGAR accession 0001730168-25-000121",
-   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.htm",
-   "published": "2025-12-18",
-   "kind": "filing",
-   "reliability": "primary"
-  },
-  {
-   "id": "sec_0001730168-25-000098",
-   "publisher": "SEC 10-Q 2025-09-10",
-   "title": "Broadcom 10-Q, SEC EDGAR accession 0001730168-25-000098",
-   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000098/0001730168-25-000098-index.htm",
-   "published": "2025-09-10",
    "kind": "filing",
    "reliability": "primary"
   },
@@ -4084,6 +4076,20 @@
    "derived": true
   },
   {
+   "id": "sec_broadcom_capex_quarter_q32026",
+   "entity_id": "broadcom",
+   "key": "capex_quarter",
+   "period": "Q3 2026",
+   "end": "2026-11-01",
+   "value": 0.945,
+   "unit": "USD_bn",
+   "source_ids": [
+    "sec_0001730168-26-000094",
+    "sec_0001730168-26-000080"
+   ],
+   "derived": true
+  },
+  {
    "id": "sec_broadcom_capex_quarter_q22026",
    "entity_id": "broadcom",
    "key": "capex_quarter",
@@ -4133,7 +4139,7 @@
    "value": 0.237,
    "unit": "USD_bn",
    "source_ids": [
-    "sec_0001730168-25-000121",
+    "sec_0001730168-26-000094",
     "sec_0001730168-26-000080"
    ],
    "derived": true
@@ -4180,16 +4186,16 @@
    "derived": false
   },
   {
-   "id": "sec_broadcom_capex_quarter_q32024",
+   "id": "sec_broadcom_operating_cash_flow_quarter_q32026",
    "entity_id": "broadcom",
-   "key": "capex_quarter",
-   "period": "Q3 2024",
-   "end": "2024-11-03",
-   "value": 0.122,
+   "key": "operating_cash_flow_quarter",
+   "period": "Q3 2026",
+   "end": "2026-11-01",
+   "value": 14.289,
    "unit": "USD_bn",
    "source_ids": [
-    "sec_0001730168-25-000121",
-    "sec_0001730168-25-000098"
+    "sec_0001730168-26-000094",
+    "sec_0001730168-26-000080"
    ],
    "derived": true
   },
@@ -4243,7 +4249,7 @@
    "value": 7.703,
    "unit": "USD_bn",
    "source_ids": [
-    "sec_0001730168-25-000121",
+    "sec_0001730168-26-000094",
     "sec_0001730168-26-000080"
    ],
    "derived": true
@@ -4290,16 +4296,16 @@
    "derived": false
   },
   {
-   "id": "sec_broadcom_operating_cash_flow_quarter_q32024",
+   "id": "sec_broadcom_free_cash_flow_quarter_q32026",
    "entity_id": "broadcom",
-   "key": "operating_cash_flow_quarter",
-   "period": "Q3 2024",
-   "end": "2024-11-03",
-   "value": 5.604,
+   "key": "free_cash_flow_quarter",
+   "period": "Q3 2026",
+   "end": "2026-11-01",
+   "value": 13.344,
    "unit": "USD_bn",
    "source_ids": [
-    "sec_0001730168-25-000121",
-    "sec_0001730168-25-000098"
+    "sec_0001730168-26-000094",
+    "sec_0001730168-26-000080"
    ],
    "derived": true
   },
@@ -4353,7 +4359,7 @@
    "value": 7.466,
    "unit": "USD_bn",
    "source_ids": [
-    "sec_0001730168-25-000121",
+    "sec_0001730168-26-000094",
     "sec_0001730168-26-000080"
    ],
    "derived": true
@@ -4400,16 +4406,16 @@
    "derived": true
   },
   {
-   "id": "sec_broadcom_free_cash_flow_quarter_q32024",
+   "id": "sec_broadcom_revenue_quarter_q32026",
    "entity_id": "broadcom",
-   "key": "free_cash_flow_quarter",
-   "period": "Q3 2024",
-   "end": "2024-11-03",
-   "value": 5.482,
+   "key": "revenue_quarter",
+   "period": "Q3 2026",
+   "end": "2026-11-01",
+   "value": 35.442,
    "unit": "USD_bn",
    "source_ids": [
-    "sec_0001730168-25-000121",
-    "sec_0001730168-25-000098"
+    "sec_0001730168-26-000094",
+    "sec_0001730168-26-000080"
    ],
    "derived": true
   },
@@ -4461,7 +4467,7 @@
    "value": 18.015,
    "unit": "USD_bn",
    "source_ids": [
-    "sec_0001730168-25-000121",
+    "sec_0001730168-26-000094",
     "sec_0001730168-26-000080"
    ],
    "derived": true
@@ -4504,20 +4510,6 @@
     "sec_0001730168-26-000016"
    ],
    "derived": false
-  },
-  {
-   "id": "sec_broadcom_revenue_quarter_q32024",
-   "entity_id": "broadcom",
-   "key": "revenue_quarter",
-   "period": "Q3 2024",
-   "end": "2024-11-03",
-   "value": 14.054,
-   "unit": "USD_bn",
-   "source_ids": [
-    "sec_0001730168-25-000121",
-    "sec_0001730168-25-000098"
-   ],
-   "derived": true
   },
   {
    "id": "sec_amd_capex_quarter_q32026",
@@ -5976,10 +5968,10 @@
   {
    "entity_id": "broadcom",
    "form": "10-K",
-   "filed": "2025-12-18",
-   "report_date": "2025-11-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
-   "accession": "0001730168-25-000121"
+   "filed": "2026-12-16",
+   "report_date": "2026-11-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+   "accession": "0001730168-26-000094"
   },
   {
    "entity_id": "broadcom",
@@ -6080,10 +6072,10 @@
   {
    "entity_id": "tsmc",
    "form": "6-K",
-   "filed": "2026-12-16",
-   "report_date": "2026-12-16",
-   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm",
-   "accession": "0001046179-26-000876"
+   "filed": "2026-12-17",
+   "report_date": "2026-12-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm",
+   "accession": "0001046179-26-000878"
   },
   {
    "entity_id": "asml",
