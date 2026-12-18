@@ -385,45 +385,6 @@
     ]
   },
   {
-    "adapter": "fred",
-    "started_at": "2026-11-27T23:32:06.807Z",
-    "finished_at": "2026-11-27T23:32:07.168Z",
-    "status": "ok",
-    "rows": 1,
-    "errors": [],
-    "notes": [
-      "macro_dgs10 = 4.85 (2026-11-25)"
-    ]
-  },
-  {
-    "adapter": "treasury",
-    "started_at": "2026-11-27T23:32:07.171Z",
-    "finished_at": "2026-11-27T23:32:07.934Z",
-    "status": "ok",
-    "rows": 3,
-    "errors": [],
-    "notes": [
-      "macro_federal_debt = 40770.71 (2026-11-25)",
-      "macro_interest_public = 98.62 (2026-10-31)",
-      "macro_interest_total = 115.46 (2026-10-31)"
-    ]
-  },
-  {
-    "adapter": "quotes",
-    "started_at": "2026-11-27T23:32:07.988Z",
-    "finished_at": "2026-11-27T23:32:13.127Z",
-    "status": "ok",
-    "rows": 468,
-    "errors": [],
-    "notes": [
-      "softbank: 9984.T not covered by Financial Modeling Prep",
-      "oracle: ORCL not covered on the current Financial Modeling Prep plan",
-      "broadcom: AVGO not covered on the current Financial Modeling Prep plan",
-      "samsung: 005930.KS not covered by Financial Modeling Prep",
-      "asml: ASML not covered on the current Financial Modeling Prep plan"
-    ]
-  },
-  {
     "adapter": "sec",
     "started_at": "2026-11-28T15:29:40.999Z",
     "finished_at": "2026-11-28T15:29:45.375Z",
@@ -3369,6 +3330,45 @@
     "errors": [],
     "notes": [
       "not licensed: disabled stub, no scraping"
+    ]
+  },
+  {
+    "adapter": "fred",
+    "started_at": "2026-12-18T16:21:56.642Z",
+    "finished_at": "2026-12-18T16:21:57.036Z",
+    "status": "ok",
+    "rows": 1,
+    "errors": [],
+    "notes": [
+      "macro_dgs10 = 4.9 (2026-12-16)"
+    ]
+  },
+  {
+    "adapter": "treasury",
+    "started_at": "2026-12-18T16:21:57.040Z",
+    "finished_at": "2026-12-18T16:21:57.711Z",
+    "status": "ok",
+    "rows": 3,
+    "errors": [],
+    "notes": [
+      "macro_federal_debt = 40863.73 (2026-12-16)",
+      "macro_interest_public = 202.4 (2026-11-30)",
+      "macro_interest_total = 245.2 (2026-11-30)"
+    ]
+  },
+  {
+    "adapter": "quotes",
+    "started_at": "2026-12-18T16:21:57.714Z",
+    "finished_at": "2026-12-18T16:22:04.031Z",
+    "status": "ok",
+    "rows": 468,
+    "errors": [],
+    "notes": [
+      "softbank: 9984.T not covered by Financial Modeling Prep",
+      "oracle: ORCL not covered on the current Financial Modeling Prep plan",
+      "broadcom: AVGO not covered on the current Financial Modeling Prep plan",
+      "samsung: 005930.KS not covered by Financial Modeling Prep",
+      "asml: ASML not covered on the current Financial Modeling Prep plan"
     ]
   }
 ]
