@@ -430,52 +430,6 @@
   },
   {
     "adapter": "gdelt",
-    "started_at": "2026-11-29T20:54:13.614Z",
-    "finished_at": "2026-11-29T20:55:03.493Z",
-    "status": "failed",
-    "rows": 0,
-    "errors": [
-      "…L)%20(invest%20OR%20commitment%20OR%20gigawatt%20OR%20capacity%20OR%20agreement)&mode=ArtList&format=json&maxrecords=250&sort=DateDesc&timespan=1d: fetch failed"
-    ],
-    "notes": [
-      "0 headline(s) over 1 day(s)"
-    ]
-  },
-  {
-    "adapter": "rss",
-    "started_at": "2026-11-29T20:55:03.496Z",
-    "finished_at": "2026-11-29T20:55:04.778Z",
-    "status": "ok",
-    "rows": 0,
-    "errors": [],
-    "notes": [
-      "0 headline(s) over 1 day(s)"
-    ]
-  },
-  {
-    "adapter": "bloomberg",
-    "started_at": "2026-11-29T20:55:04.781Z",
-    "finished_at": "2026-11-29T20:55:04.781Z",
-    "status": "skipped",
-    "rows": 0,
-    "errors": [],
-    "notes": [
-      "not licensed: disabled stub, no scraping"
-    ]
-  },
-  {
-    "adapter": "ft",
-    "started_at": "2026-11-29T20:55:04.783Z",
-    "finished_at": "2026-11-29T20:55:04.783Z",
-    "status": "skipped",
-    "rows": 0,
-    "errors": [],
-    "notes": [
-      "not licensed: disabled stub, no scraping"
-    ]
-  },
-  {
-    "adapter": "gdelt",
     "started_at": "2026-11-30T08:59:49.544Z",
     "finished_at": "2026-11-30T09:00:40.378Z",
     "status": "failed",
@@ -3369,6 +3323,50 @@
       "broadcom: AVGO not covered on the current Financial Modeling Prep plan",
       "samsung: 005930.KS not covered by Financial Modeling Prep",
       "asml: ASML not covered on the current Financial Modeling Prep plan"
+    ]
+  },
+  {
+    "adapter": "gdelt",
+    "started_at": "2026-12-18T22:26:26.683Z",
+    "finished_at": "2026-12-18T22:27:20.804Z",
+    "status": "ok",
+    "rows": 0,
+    "errors": [],
+    "notes": [
+      "0 headline(s) over 1 day(s)"
+    ]
+  },
+  {
+    "adapter": "rss",
+    "started_at": "2026-12-18T22:27:20.808Z",
+    "finished_at": "2026-12-18T22:27:21.446Z",
+    "status": "ok",
+    "rows": 7,
+    "errors": [],
+    "notes": [
+      "7 headline(s) over 1 day(s)"
+    ]
+  },
+  {
+    "adapter": "bloomberg",
+    "started_at": "2026-12-18T22:27:21.449Z",
+    "finished_at": "2026-12-18T22:27:21.449Z",
+    "status": "skipped",
+    "rows": 0,
+    "errors": [],
+    "notes": [
+      "not licensed: disabled stub, no scraping"
+    ]
+  },
+  {
+    "adapter": "ft",
+    "started_at": "2026-12-18T22:27:21.451Z",
+    "finished_at": "2026-12-18T22:27:21.451Z",
+    "status": "skipped",
+    "rows": 0,
+    "errors": [],
+    "notes": [
+      "not licensed: disabled stub, no scraping"
     ]
   }
 ]
