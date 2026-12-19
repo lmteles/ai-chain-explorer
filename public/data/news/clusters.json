@@ -1,6 +1,6 @@
 {
  "adapter": "news",
- "updated_at": "2026-12-19T12:47:16.123Z",
+ "updated_at": "2026-12-19T21:41:53.194Z",
  "clusters": [
   {
    "id": "c_839530fbda",
@@ -2398,23 +2398,6 @@
      "domain": "pymnts.com",
      "seen": "2026-11-06T01:00:00Z",
      "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_3a06f84c0f",
-   "entity_ids": [
-    "openai"
-   ],
-   "first_seen": "2026-11-04T14:30:00.000Z",
-   "last_seen": "2026-11-04T14:30:00.000Z",
-   "headlines": [
-    {
-     "title": "OpenAI to acquire Pierre Computer Company, Inc.",
-     "url": "https://openai.com/index/openai-to-acquire-pierre",
-     "domain": "openai.com",
-     "seen": "2026-11-04T14:30:00.000Z",
-     "source": "rss"
     }
    ]
   }
