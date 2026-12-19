@@ -1,12 +1,12 @@
 {
  "adapter": "quotes",
- "fetched_at": "2026-12-18T20:38:51.410Z",
+ "fetched_at": "2026-12-19T00:40:58.713Z",
  "metrics": [
   {
    "id": "mkt_microsoft_market_cap",
    "entity_id": "microsoft",
    "key": "market_cap",
-   "value": 3361.84,
+   "value": 3357.75,
    "low": null,
    "high": null,
    "unit": "USD_bn",
@@ -17,13 +17,13 @@
    ],
    "confidence": "high",
    "as_of": "2026-12-18",
-   "note": "MSFT at $452.7. For ADRs, the market cap of the underlying company in USD."
+   "note": "MSFT at $452.15. For ADRs, the market cap of the underlying company in USD."
   },
   {
    "id": "mkt_amazon_market_cap",
    "entity_id": "amazon",
    "key": "market_cap",
-   "value": 2863.69,
+   "value": 2858.77,
    "low": null,
    "high": null,
    "unit": "USD_bn",
@@ -34,13 +34,13 @@
    ],
    "confidence": "high",
    "as_of": "2026-12-18",
-   "note": "AMZN at $264.835. For ADRs, the market cap of the underlying company in USD."
+   "note": "AMZN at $264.38. For ADRs, the market cap of the underlying company in USD."
   },
   {
    "id": "mkt_alphabet_market_cap",
    "entity_id": "alphabet",
    "key": "market_cap",
-   "value": 3434.45,
+   "value": 3431.17,
    "low": null,
    "high": null,
    "unit": "USD_bn",
@@ -51,13 +51,13 @@
    ],
    "confidence": "high",
    "as_of": "2026-12-18",
-   "note": "GOOGL at $282.76. For ADRs, the market cap of the underlying company in USD."
+   "note": "GOOGL at $282.49. For ADRs, the market cap of the underlying company in USD."
   },
   {
    "id": "mkt_meta_market_cap",
    "entity_id": "meta",
    "key": "market_cap",
-   "value": 1820.81,
+   "value": 1821.22,
    "low": null,
    "high": null,
    "unit": "USD_bn",
@@ -68,13 +68,13 @@
    ],
    "confidence": "high",
    "as_of": "2026-12-18",
-   "note": "META at $712.30011. For ADRs, the market cap of the underlying company in USD."
+   "note": "META at $712.46. For ADRs, the market cap of the underlying company in USD."
   },
   {
    "id": "mkt_nvidia_market_cap",
    "entity_id": "nvidia",
    "key": "market_cap",
-   "value": 3359.52,
+   "value": 3389.28,
    "low": null,
    "high": null,
    "unit": "USD_bn",
@@ -85,13 +85,13 @@
    ],
    "confidence": "high",
    "as_of": "2026-12-18",
-   "note": "NVDA at $139.98. For ADRs, the market cap of the underlying company in USD."
+   "note": "NVDA at $141.22. For ADRs, the market cap of the underlying company in USD."
   },
   {
    "id": "mkt_amd_market_cap",
    "entity_id": "amd",
    "key": "market_cap",
-   "value": 839.38,
+   "value": 841.1,
    "low": null,
    "high": null,
    "unit": "USD_bn",
@@ -102,13 +102,13 @@
    ],
    "confidence": "high",
    "as_of": "2026-12-18",
-   "note": "AMD at $511.79. For ADRs, the market cap of the underlying company in USD."
+   "note": "AMD at $512.84. For ADRs, the market cap of the underlying company in USD."
   },
   {
    "id": "mkt_apple_market_cap",
    "entity_id": "apple",
    "key": "market_cap",
-   "value": 4902.58,
+   "value": 4908.4,
    "low": null,
    "high": null,
    "unit": "USD_bn",
@@ -119,13 +119,13 @@
    ],
    "confidence": "high",
    "as_of": "2026-12-18",
-   "note": "AAPL at $337.36. For ADRs, the market cap of the underlying company in USD."
+   "note": "AAPL at $337.76. For ADRs, the market cap of the underlying company in USD."
   },
   {
    "id": "mkt_tesla_market_cap",
    "entity_id": "tesla",
    "key": "market_cap",
-   "value": 1536.28,
+   "value": 1554.74,
    "low": null,
    "high": null,
    "unit": "USD_bn",
@@ -136,13 +136,13 @@
    ],
    "confidence": "high",
    "as_of": "2026-12-18",
-   "note": "TSLA at $388.66. For ADRs, the market cap of the underlying company in USD."
+   "note": "TSLA at $393.33. For ADRs, the market cap of the underlying company in USD."
   },
   {
    "id": "mkt_tsmc_market_cap",
    "entity_id": "tsmc",
    "key": "market_cap",
-   "value": 1846.91,
+   "value": 1841.51,
    "low": null,
    "high": null,
    "unit": "USD_bn",
@@ -153,7 +153,7 @@
    ],
    "confidence": "high",
    "as_of": "2026-12-18",
-   "note": "TSM at $356.09991. For ADRs, the market cap of the underlying company in USD."
+   "note": "TSM at $355.06. For ADRs, the market cap of the underlying company in USD."
   }
  ],
  "sources": [
@@ -824,7 +824,7 @@
    "key": "price",
    "period": "2026-12-18",
    "end": "2026-12-18",
-   "value": 452.66,
+   "value": 452.15,
    "unit": "USD",
    "source_ids": [
     "fmp_quotes"
@@ -1487,7 +1487,7 @@
    "key": "price",
    "period": "2026-12-18",
    "end": "2026-12-18",
-   "value": 265.21,
+   "value": 264.38,
    "unit": "USD",
    "source_ids": [
     "fmp_quotes"
@@ -2150,7 +2150,7 @@
    "key": "price",
    "period": "2026-12-18",
    "end": "2026-12-18",
-   "value": 282.8,
+   "value": 282.49,
    "unit": "USD",
    "source_ids": [
     "fmp_quotes"
@@ -2813,7 +2813,7 @@
    "key": "price",
    "period": "2026-12-18",
    "end": "2026-12-18",
-   "value": 713.91,
+   "value": 712.46,
    "unit": "USD",
    "source_ids": [
     "fmp_quotes"
@@ -3476,7 +3476,7 @@
    "key": "price",
    "period": "2026-12-18",
    "end": "2026-12-18",
-   "value": 140.01,
+   "value": 141.22,
    "unit": "USD",
    "source_ids": [
     "fmp_quotes"
@@ -4139,7 +4139,7 @@
    "key": "price",
    "period": "2026-12-18",
    "end": "2026-12-18",
-   "value": 511.325,
+   "value": 512.84,
    "unit": "USD",
    "source_ids": [
     "fmp_quotes"
@@ -4802,7 +4802,7 @@
    "key": "price",
    "period": "2026-12-18",
    "end": "2026-12-18",
-   "value": 337.17999,
+   "value": 337.76,
    "unit": "USD",
    "source_ids": [
     "fmp_quotes"
@@ -5465,7 +5465,7 @@
    "key": "price",
    "period": "2026-12-18",
    "end": "2026-12-18",
-   "value": 388.995,
+   "value": 393.33,
    "unit": "USD",
    "source_ids": [
     "fmp_quotes"
@@ -6128,7 +6128,7 @@
    "key": "price",
    "period": "2026-12-18",
    "end": "2026-12-18",
-   "value": 356,
+   "value": 355.06,
    "unit": "USD",
    "source_ids": [
     "fmp_quotes"
