@@ -1,7 +1,24 @@
 {
  "adapter": "news",
- "updated_at": "2026-12-20T12:53:11.245Z",
+ "updated_at": "2026-12-20T21:55:52.261Z",
  "clusters": [
+  {
+   "id": "c_d094334ec2",
+   "entity_ids": [
+    "tesla"
+   ],
+   "first_seen": "2026-12-20T12:15:00Z",
+   "last_seen": "2026-12-20T12:15:00Z",
+   "headlines": [
+    {
+     "title": "10 Reasons To Buy Tesla Cybertruck Before It Disappears As Production Winds Down And Only Cyberbeast Remains",
+     "url": "https://www.ibtimes.com.au/tesla-cybertruck-production-ending-2027-buying-guide-1881196",
+     "domain": "ibtimes.com.au",
+     "seen": "2026-12-20T12:15:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
   {
    "id": "c_839530fbda",
    "entity_ids": [
