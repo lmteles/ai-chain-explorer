@@ -3370,5 +3370,18 @@
     "notes": [
       "not licensed: disabled stub, no scraping"
     ]
+  },
+  {
+    "adapter": "ir",
+    "started_at": "2026-12-21T16:47:27.952Z",
+    "finished_at": "2026-12-21T16:47:31.536Z",
+    "status": "ok",
+    "rows": 3,
+    "errors": [],
+    "notes": [
+      "tsmc-results-2026-09-30: a3q26e_withguidancexfinal.htm sha256 a504660306c0…, a3q26presentatione.htm sha256 a89addf16569…",
+      "tsmc-20f-2025-12-31: tsm-20251231.htm sha256 d2da9a5aeb5c…",
+      "asml-results-2026-09-27: pressreleasefinancialresul.htm sha256 ba8a8c1c60c1…"
+    ]
   }
 ]
