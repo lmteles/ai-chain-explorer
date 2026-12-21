@@ -681,50 +681,6 @@
     ]
   },
   {
-    "adapter": "gdelt",
-    "started_at": "2026-12-05T08:26:33.822Z",
-    "finished_at": "2026-12-05T08:26:48.017Z",
-    "status": "ok",
-    "rows": 30,
-    "errors": [],
-    "notes": [
-      "30 headline(s) over 1 day(s)"
-    ]
-  },
-  {
-    "adapter": "rss",
-    "started_at": "2026-12-05T08:26:48.020Z",
-    "finished_at": "2026-12-05T08:26:49.081Z",
-    "status": "ok",
-    "rows": 3,
-    "errors": [],
-    "notes": [
-      "3 headline(s) over 1 day(s)"
-    ]
-  },
-  {
-    "adapter": "bloomberg",
-    "started_at": "2026-12-05T08:26:49.083Z",
-    "finished_at": "2026-12-05T08:26:49.083Z",
-    "status": "skipped",
-    "rows": 0,
-    "errors": [],
-    "notes": [
-      "not licensed: disabled stub, no scraping"
-    ]
-  },
-  {
-    "adapter": "ft",
-    "started_at": "2026-12-05T08:26:49.084Z",
-    "finished_at": "2026-12-05T08:26:49.085Z",
-    "status": "skipped",
-    "rows": 0,
-    "errors": [],
-    "notes": [
-      "not licensed: disabled stub, no scraping"
-    ]
-  },
-  {
     "adapter": "sec",
     "started_at": "2026-12-05T15:35:36.989Z",
     "finished_at": "2026-12-05T15:35:41.413Z",
@@ -3367,6 +3323,50 @@
       "broadcom: AVGO not covered on the current Financial Modeling Prep plan",
       "samsung: 005930.KS not covered by Financial Modeling Prep",
       "asml: ASML not covered on the current Financial Modeling Prep plan"
+    ]
+  },
+  {
+    "adapter": "gdelt",
+    "started_at": "2026-12-21T06:19:36.049Z",
+    "finished_at": "2026-12-21T06:19:49.291Z",
+    "status": "ok",
+    "rows": 13,
+    "errors": [],
+    "notes": [
+      "13 headline(s) over 1 day(s)"
+    ]
+  },
+  {
+    "adapter": "rss",
+    "started_at": "2026-12-21T06:19:49.294Z",
+    "finished_at": "2026-12-21T06:19:49.730Z",
+    "status": "ok",
+    "rows": 0,
+    "errors": [],
+    "notes": [
+      "0 headline(s) over 1 day(s)"
+    ]
+  },
+  {
+    "adapter": "bloomberg",
+    "started_at": "2026-12-21T06:19:49.732Z",
+    "finished_at": "2026-12-21T06:19:49.732Z",
+    "status": "skipped",
+    "rows": 0,
+    "errors": [],
+    "notes": [
+      "not licensed: disabled stub, no scraping"
+    ]
+  },
+  {
+    "adapter": "ft",
+    "started_at": "2026-12-21T06:19:49.733Z",
+    "finished_at": "2026-12-21T06:19:49.733Z",
+    "status": "skipped",
+    "rows": 0,
+    "errors": [],
+    "notes": [
+      "not licensed: disabled stub, no scraping"
     ]
   }
 ]
