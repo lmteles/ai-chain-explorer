@@ -1,7 +1,58 @@
 {
  "adapter": "news",
- "updated_at": "2026-12-22T01:01:01.128Z",
+ "updated_at": "2026-12-22T14:38:56.112Z",
  "clusters": [
+  {
+   "id": "c_0acd93e51a",
+   "entity_ids": [
+    "oracle"
+   ],
+   "first_seen": "2026-12-22T06:30:00Z",
+   "last_seen": "2026-12-22T06:30:00Z",
+   "headlines": [
+    {
+     "title": "Oracle $263 billion AI bet raises debt , execution risks for Larry Ellison",
+     "url": "https://www.business-standard.com/world-news/oracle-263-billion-ai-investment-debt-execution-risks-larry-ellison-126122200307_1.html",
+     "domain": "business-standard.com",
+     "seen": "2026-12-22T06:30:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_8772e0e4dc",
+   "entity_ids": [
+    "amazon"
+   ],
+   "first_seen": "2026-12-21T23:30:00Z",
+   "last_seen": "2026-12-21T23:30:00Z",
+   "headlines": [
+    {
+     "title": "Northeast Texas water district to consider $2M Amazon grant , release of water",
+     "url": "https://marshallnewsmessenger.com/2026/12/21/northeast-texas-water-district-to-consider-2m-amazon-grant-release-of-water/",
+     "domain": "marshallnewsmessenger.com",
+     "seen": "2026-12-21T23:30:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_ac49d9cef1",
+   "entity_ids": [
+    "amazon"
+   ],
+   "first_seen": "2026-12-21T23:30:00Z",
+   "last_seen": "2026-12-21T23:30:00Z",
+   "headlines": [
+    {
+     "title": "Last - Minute Amazon Gifts That Look Thoughtful , $6 and Up",
+     "url": "https://www.eonline.com/ca/news/1426341/last-minute-amazon-gifts-that-look-thoughtful-s6-and-up",
+     "domain": "eonline.com",
+     "seen": "2026-12-21T23:30:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
   {
    "id": "c_d094334ec2",
    "entity_ids": [
@@ -2168,133 +2219,6 @@
      "url": "https://thearabianpost.com/openai-abandons-secrecy-agreements-for-future-data-centres/",
      "domain": "thearabianpost.com",
      "seen": "2026-11-07T17:30:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_aa864396de",
-   "entity_ids": [
-    "amazon"
-   ],
-   "first_seen": "2026-11-07T09:30:00Z",
-   "last_seen": "2026-11-07T11:30:00Z",
-   "headlines": [
-    {
-     "title": "Amazon AI Spending is Pressuring Free Cash Flow . Is the Stock Still a Buy ? ",
-     "url": "https://www.fool.com/investing/2026/11/07/amazon-s-ai-spending-is-pressuring-free-cash-flow-is-the-stock-still-a-buy/",
-     "domain": "fool.com",
-     "seen": "2026-11-07T09:30:00Z",
-     "source": "gdelt"
-    },
-    {
-     "title": "Amazon AI Spending is Pressuring Free Cash Flow . Is the Stock Still a Buy ? ",
-     "url": "https://www.aol.com/articles/amazon-ai-spending-pressuring-free-093002000.html",
-     "domain": "aol.com",
-     "seen": "2026-11-07T11:30:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_a1fe0f1209",
-   "entity_ids": [
-    "microsoft"
-   ],
-   "first_seen": "2026-11-07T11:30:00Z",
-   "last_seen": "2026-11-07T11:30:00Z",
-   "headlines": [
-    {
-     "title": "Microsoft $1 billion Amsterdam data centre project faces protests over AI infrastructure costs - details inside",
-     "url": "https://www.livemint.com/companies/news/microsofts-1-billion-amsterdam-data-centre-project-faces-protests-over-ai-infrastructure-costs-details-inside-11794048139305.html",
-     "domain": "livemint.com",
-     "seen": "2026-11-07T11:30:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_fb50e81ade",
-   "entity_ids": [
-    "amd"
-   ],
-   "first_seen": "2026-11-07T11:30:00Z",
-   "last_seen": "2026-11-07T11:30:00Z",
-   "headlines": [
-    {
-     "title": "Advanced Micro Devices ( AMD ) Recently Crashed Out of the $1 Trillion Club . Should You Buy the Dip ? ",
-     "url": "https://www.aol.com/articles/advanced-micro-devices-amd-recently-104800000.html",
-     "domain": "aol.com",
-     "seen": "2026-11-07T11:30:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_9c8ffcb849",
-   "entity_ids": [
-    "samsung"
-   ],
-   "first_seen": "2026-11-07T07:00:00Z",
-   "last_seen": "2026-11-07T07:00:00Z",
-   "headlines": [
-    {
-     "title": "4 Disadvantages Of Buying Cheap Samsung Tablets",
-     "url": "https://www.bgr.com/2303619/disadvantages-cheap-samsung-tablets/",
-     "domain": "bgr.com",
-     "seen": "2026-11-07T07:00:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_ef4fc76dc9",
-   "entity_ids": [
-    "alphabet"
-   ],
-   "first_seen": "2026-11-07T07:00:00Z",
-   "last_seen": "2026-11-07T07:00:00Z",
-   "headlines": [
-    {
-     "title": "Google Parent Alphabet Builds $548 Mn Stake In Qualcomm",
-     "url": "https://www.businessworld.in/article/google-parent-alphabet-builds-548-mn-stake-in-qualcomm-632564",
-     "domain": "businessworld.in",
-     "seen": "2026-11-07T07:00:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_1c73475672",
-   "entity_ids": [
-    "oracle",
-    "microsoft"
-   ],
-   "first_seen": "2026-11-07T07:00:00Z",
-   "last_seen": "2026-11-07T07:00:00Z",
-   "headlines": [
-    {
-     "title": "Microsoft Reviews Billions In Cloud Deals , Winds Down Oracle Arrangement : Report",
-     "url": "https://www.businessworld.in/article/microsoft-reviews-billions-in-cloud-deals-winds-down-oracle-arrangement-report-632546",
-     "domain": "businessworld.in",
-     "seen": "2026-11-07T07:00:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_931be39086",
-   "entity_ids": [
-    "meta"
-   ],
-   "first_seen": "2026-11-07T06:00:00Z",
-   "last_seen": "2026-11-07T06:00:00Z",
-   "headlines": [
-    {
-     "title": "Better Stock Split to Buy : Meta Platforms vs . Sandisk",
-     "url": "https://www.fool.com/investing/2026/11/07/better-stock-split-to-buy-meta-platforms-vs-sandis/",
-     "domain": "fool.com",
-     "seen": "2026-11-07T06:00:00Z",
      "source": "gdelt"
     }
    ]
