@@ -1,6 +1,6 @@
 {
  "adapter": "news",
- "updated_at": "2026-12-22T14:38:56.112Z",
+ "updated_at": "2026-12-22T23:34:03.589Z",
  "clusters": [
   {
    "id": "c_0acd93e51a",
@@ -2150,75 +2150,6 @@
      "url": "https://nypost.com/shopping/apple-early-black-friday-sale-deals-2026/",
      "domain": "nypost.com",
      "seen": "2026-11-08T11:30:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_3598942b53",
-   "entity_ids": [
-    "nvidia"
-   ],
-   "first_seen": "2026-11-07T19:00:00Z",
-   "last_seen": "2026-11-07T19:00:00Z",
-   "headlines": [
-    {
-     "title": "Nvidia Stock Has More Than 60 % Upside According to Analyst Average Price Target . Should You Buy While the AI Trade Wobbles ? ",
-     "url": "https://www.aol.com/articles/nvidia-stock-more-60-upside-182000000.html",
-     "domain": "aol.com",
-     "seen": "2026-11-07T19:00:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_251888ca63",
-   "entity_ids": [
-    "oracle",
-    "microsoft"
-   ],
-   "first_seen": "2026-11-07T17:30:00Z",
-   "last_seen": "2026-11-07T17:30:00Z",
-   "headlines": [
-    {
-     "title": "Microsoft is winding down deal with Oracle | The Manila Times",
-     "url": "https://www.manilatimes.net/2026/11/08/business/top-business/microsoft-is-winding-down-deal-with-oracle/2464470",
-     "domain": "manilatimes.net",
-     "seen": "2026-11-07T17:30:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_6e538fe2c0",
-   "entity_ids": [
-    "openai"
-   ],
-   "first_seen": "2026-11-07T17:30:00Z",
-   "last_seen": "2026-11-07T17:30:00Z",
-   "headlines": [
-    {
-     "title": "OpenAI seeks $20 billion after cutting funding target , FT says",
-     "url": "http://www.trinidadtimes.com/news/279406081/openai-seeks-usd20-billion-after-cutting-funding-target-ft-says",
-     "domain": "trinidadtimes.com",
-     "seen": "2026-11-07T17:30:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_52ee9c25a8",
-   "entity_ids": [
-    "openai"
-   ],
-   "first_seen": "2026-11-07T17:30:00Z",
-   "last_seen": "2026-11-07T17:30:00Z",
-   "headlines": [
-    {
-     "title": "OpenAI abandons secrecy agreements for future data centres",
-     "url": "https://thearabianpost.com/openai-abandons-secrecy-agreements-for-future-data-centres/",
-     "domain": "thearabianpost.com",
-     "seen": "2026-11-07T17:30:00Z",
      "source": "gdelt"
     }
    ]
