@@ -500,45 +500,6 @@
   },
   {
     "adapter": "fred",
-    "started_at": "2026-12-08T20:34:53.023Z",
-    "finished_at": "2026-12-08T20:34:53.642Z",
-    "status": "ok",
-    "rows": 1,
-    "errors": [],
-    "notes": [
-      "macro_dgs10 = 5.01 (2026-12-04)"
-    ]
-  },
-  {
-    "adapter": "treasury",
-    "started_at": "2026-12-08T20:34:53.645Z",
-    "finished_at": "2026-12-08T20:34:54.659Z",
-    "status": "ok",
-    "rows": 3,
-    "errors": [],
-    "notes": [
-      "macro_federal_debt = 40807.7 (2026-12-04)",
-      "macro_interest_public = 202.4 (2026-11-30)",
-      "macro_interest_total = 245.2 (2026-11-30)"
-    ]
-  },
-  {
-    "adapter": "quotes",
-    "started_at": "2026-12-08T20:34:54.662Z",
-    "finished_at": "2026-12-08T20:34:59.996Z",
-    "status": "ok",
-    "rows": 468,
-    "errors": [],
-    "notes": [
-      "softbank: 9984.T not covered by Financial Modeling Prep",
-      "oracle: ORCL not covered on the current Financial Modeling Prep plan",
-      "broadcom: AVGO not covered on the current Financial Modeling Prep plan",
-      "samsung: 005930.KS not covered by Financial Modeling Prep",
-      "asml: ASML not covered on the current Financial Modeling Prep plan"
-    ]
-  },
-  {
-    "adapter": "fred",
     "started_at": "2026-12-09T05:55:36.338Z",
     "finished_at": "2026-12-09T05:55:36.795Z",
     "status": "ok",
@@ -3373,6 +3334,45 @@
     "adapter": "quotes",
     "started_at": "2026-12-23T14:59:44.328Z",
     "finished_at": "2026-12-23T14:59:49.381Z",
+    "status": "ok",
+    "rows": 468,
+    "errors": [],
+    "notes": [
+      "softbank: 9984.T not covered by Financial Modeling Prep",
+      "oracle: ORCL not covered on the current Financial Modeling Prep plan",
+      "broadcom: AVGO not covered on the current Financial Modeling Prep plan",
+      "samsung: 005930.KS not covered by Financial Modeling Prep",
+      "asml: ASML not covered on the current Financial Modeling Prep plan"
+    ]
+  },
+  {
+    "adapter": "fred",
+    "started_at": "2026-12-23T20:45:51.021Z",
+    "finished_at": "2026-12-23T20:45:51.407Z",
+    "status": "ok",
+    "rows": 1,
+    "errors": [],
+    "notes": [
+      "macro_dgs10 = 5.02 (2026-12-21)"
+    ]
+  },
+  {
+    "adapter": "treasury",
+    "started_at": "2026-12-23T20:45:51.410Z",
+    "finished_at": "2026-12-23T20:45:52.127Z",
+    "status": "ok",
+    "rows": 3,
+    "errors": [],
+    "notes": [
+      "macro_federal_debt = 40866.81 (2026-12-21)",
+      "macro_interest_public = 202.4 (2026-11-30)",
+      "macro_interest_total = 245.2 (2026-11-30)"
+    ]
+  },
+  {
+    "adapter": "quotes",
+    "started_at": "2026-12-23T20:45:52.130Z",
+    "finished_at": "2026-12-23T20:45:57.616Z",
     "status": "ok",
     "rows": 468,
     "errors": [],
