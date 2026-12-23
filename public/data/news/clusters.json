@@ -1,6 +1,6 @@
 {
  "adapter": "news",
- "updated_at": "2026-12-23T14:21:55.014Z",
+ "updated_at": "2026-12-23T23:31:23.489Z",
  "clusters": [
   {
    "id": "c_0acd93e51a",
@@ -2082,23 +2082,6 @@
      "url": "https://www.pymnts.com/news/delivery/2026/amazon-uber-eats-deal-leaves-doordash-investors-queasy/",
      "domain": "pymnts.com",
      "seen": "2026-11-09T00:30:00Z",
-     "source": "gdelt"
-    }
-   ]
-  },
-  {
-   "id": "c_118fe64c59",
-   "entity_ids": [
-    "anthropic"
-   ],
-   "first_seen": "2026-11-08T15:30:00Z",
-   "last_seen": "2026-11-08T15:30:00Z",
-   "headlines": [
-    {
-     "title": "Anthropic strikes $3 . 4B generator deal to secure data center power : FT ( ANT : Pending ) ",
-     "url": "https://seekingalpha.com/news/4668761-anthropic-strikes-3_4b-generator-deal-to-secure-data-center-power-ft",
-     "domain": "seekingalpha.com",
-     "seen": "2026-11-08T15:30:00Z",
      "source": "gdelt"
     }
    ]
