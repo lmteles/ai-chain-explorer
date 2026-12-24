@@ -1,6 +1,6 @@
 {
  "adapter": "news",
- "updated_at": "2026-12-24T06:44:21.007Z",
+ "updated_at": "2026-12-24T19:16:04.492Z",
  "clusters": [
   {
    "id": "c_0acd93e51a",
@@ -1956,57 +1956,6 @@
      "domain": "blogs.nvidia.com",
      "seen": "2026-11-10T16:00:03.000Z",
      "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "c_97be7dad62",
-   "entity_ids": [
-    "nvidia"
-   ],
-   "first_seen": "2026-11-09T14:00:01.000Z",
-   "last_seen": "2026-11-09T14:00:01.000Z",
-   "headlines": [
-    {
-     "title": "Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation",
-     "url": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/",
-     "domain": "blogs.nvidia.com",
-     "seen": "2026-11-09T14:00:01.000Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "c_57a8ba0d55",
-   "entity_ids": [
-    "nvidia"
-   ],
-   "first_seen": "2026-11-09T08:00:53.000Z",
-   "last_seen": "2026-11-09T08:00:53.000Z",
-   "headlines": [
-    {
-     "title": "NVIDIA Announces New Planned Investments in Korean Startups at the MSIT-NVIDIA AI Startup Partnership Forum",
-     "url": "https://blogs.nvidia.com/blog/korean-startup-investments-msit/",
-     "domain": "blogs.nvidia.com",
-     "seen": "2026-11-09T08:00:53.000Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "c_40c1499d4a",
-   "entity_ids": [
-    "samsung"
-   ],
-   "first_seen": "2026-11-09T07:00:00Z",
-   "last_seen": "2026-11-09T07:00:00Z",
-   "headlines": [
-    {
-     "title": "Rivals to partners ? Samsung and Hyundai hold major networking event for key managers",
-     "url": "http://english.hani.co.kr/arti/english_edition/e_business/1286431.html",
-     "domain": "english.hani.co.kr",
-     "seen": "2026-11-09T07:00:00Z",
-     "source": "gdelt"
     }
    ]
   }
