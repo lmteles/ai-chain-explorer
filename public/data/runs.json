@@ -499,45 +499,6 @@
     ]
   },
   {
-    "adapter": "fred",
-    "started_at": "2026-12-10T09:47:56.364Z",
-    "finished_at": "2026-12-10T09:47:56.699Z",
-    "status": "ok",
-    "rows": 1,
-    "errors": [],
-    "notes": [
-      "macro_dgs10 = 5.01 (2026-12-08)"
-    ]
-  },
-  {
-    "adapter": "treasury",
-    "started_at": "2026-12-10T09:47:56.701Z",
-    "finished_at": "2026-12-10T09:47:57.280Z",
-    "status": "ok",
-    "rows": 3,
-    "errors": [],
-    "notes": [
-      "macro_federal_debt = 40826.5 (2026-12-08)",
-      "macro_interest_public = 202.4 (2026-11-30)",
-      "macro_interest_total = 245.2 (2026-11-30)"
-    ]
-  },
-  {
-    "adapter": "quotes",
-    "started_at": "2026-12-10T09:47:57.283Z",
-    "finished_at": "2026-12-10T09:48:02.947Z",
-    "status": "ok",
-    "rows": 468,
-    "errors": [],
-    "notes": [
-      "softbank: 9984.T not covered by Financial Modeling Prep",
-      "oracle: ORCL not covered on the current Financial Modeling Prep plan",
-      "broadcom: AVGO not covered on the current Financial Modeling Prep plan",
-      "samsung: 005930.KS not covered by Financial Modeling Prep",
-      "asml: ASML not covered on the current Financial Modeling Prep plan"
-    ]
-  },
-  {
     "adapter": "sec",
     "started_at": "2026-12-10T22:38:14.458Z",
     "finished_at": "2026-12-10T22:38:18.567Z",
@@ -3382,6 +3343,45 @@
       "tesla: capex=PaymentsToAcquirePropertyPlantAndEquipment ocf=NetCashProvidedByUsedInOperatingActivities revenue=RevenueFromContractWithCustomerExcludingAssessedTax",
       "tsmc: no us-gaap facts (IFRS filer); figures come from investor materials in M5",
       "asml: capex=none ocf=none revenue=none"
+    ]
+  },
+  {
+    "adapter": "fred",
+    "started_at": "2026-12-24T16:37:49.613Z",
+    "finished_at": "2026-12-24T16:37:50.639Z",
+    "status": "ok",
+    "rows": 1,
+    "errors": [],
+    "notes": [
+      "macro_dgs10 = 5.02 (2026-12-22)"
+    ]
+  },
+  {
+    "adapter": "treasury",
+    "started_at": "2026-12-24T16:37:50.641Z",
+    "finished_at": "2026-12-24T16:37:51.367Z",
+    "status": "ok",
+    "rows": 3,
+    "errors": [],
+    "notes": [
+      "macro_federal_debt = 40865.07 (2026-12-22)",
+      "macro_interest_public = 202.4 (2026-11-30)",
+      "macro_interest_total = 245.2 (2026-11-30)"
+    ]
+  },
+  {
+    "adapter": "quotes",
+    "started_at": "2026-12-24T16:37:51.369Z",
+    "finished_at": "2026-12-24T16:37:57.490Z",
+    "status": "ok",
+    "rows": 468,
+    "errors": [],
+    "notes": [
+      "softbank: 9984.T not covered by Financial Modeling Prep",
+      "oracle: ORCL not covered on the current Financial Modeling Prep plan",
+      "broadcom: AVGO not covered on the current Financial Modeling Prep plan",
+      "samsung: 005930.KS not covered by Financial Modeling Prep",
+      "asml: ASML not covered on the current Financial Modeling Prep plan"
     ]
   }
 ]
