@@ -1,7 +1,24 @@
 {
  "adapter": "news",
- "updated_at": "2026-12-24T19:16:04.492Z",
+ "updated_at": "2026-12-25T06:58:51.784Z",
  "clusters": [
+  {
+   "id": "c_8518e38a98",
+   "entity_ids": [
+    "tesla"
+   ],
+   "first_seen": "2026-12-24T16:00:00Z",
+   "last_seen": "2026-12-24T16:00:00Z",
+   "headlines": [
+    {
+     "title": "Tesla at $392 : Still My Most Annoying , Unshakeable Buy",
+     "url": "https://247wallst.com/investing/2026/12/24/tesla-at-392-still-my-most-annoying-unshakeable-buy/",
+     "domain": "247wallst.com",
+     "seen": "2026-12-24T16:00:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
   {
    "id": "c_0acd93e51a",
    "entity_ids": [
