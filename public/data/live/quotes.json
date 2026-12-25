@@ -1,6 +1,6 @@
 {
  "adapter": "quotes",
- "fetched_at": "2026-12-25T02:38:47.845Z",
+ "fetched_at": "2026-12-25T10:47:48.091Z",
  "metrics": [
   {
    "id": "mkt_microsoft_market_cap",
@@ -40,7 +40,7 @@
    "id": "mkt_alphabet_market_cap",
    "entity_id": "alphabet",
    "key": "market_cap",
-   "value": 3556.3,
+   "value": 3558.46,
    "low": null,
    "high": null,
    "unit": "USD_bn",
