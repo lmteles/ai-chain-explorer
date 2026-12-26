@@ -544,50 +544,6 @@
   },
   {
     "adapter": "gdelt",
-    "started_at": "2026-12-13T22:16:59.387Z",
-    "finished_at": "2026-12-13T22:17:54.819Z",
-    "status": "ok",
-    "rows": 26,
-    "errors": [],
-    "notes": [
-      "26 headline(s) over 1 day(s)"
-    ]
-  },
-  {
-    "adapter": "rss",
-    "started_at": "2026-12-13T22:17:54.822Z",
-    "finished_at": "2026-12-13T22:17:55.259Z",
-    "status": "ok",
-    "rows": 0,
-    "errors": [],
-    "notes": [
-      "0 headline(s) over 1 day(s)"
-    ]
-  },
-  {
-    "adapter": "bloomberg",
-    "started_at": "2026-12-13T22:17:55.261Z",
-    "finished_at": "2026-12-13T22:17:55.261Z",
-    "status": "skipped",
-    "rows": 0,
-    "errors": [],
-    "notes": [
-      "not licensed: disabled stub, no scraping"
-    ]
-  },
-  {
-    "adapter": "ft",
-    "started_at": "2026-12-13T22:17:55.263Z",
-    "finished_at": "2026-12-13T22:17:55.263Z",
-    "status": "skipped",
-    "rows": 0,
-    "errors": [],
-    "notes": [
-      "not licensed: disabled stub, no scraping"
-    ]
-  },
-  {
-    "adapter": "gdelt",
     "started_at": "2026-12-14T14:54:45.676Z",
     "finished_at": "2026-12-14T14:55:46.776Z",
     "status": "ok",
@@ -3384,6 +3340,50 @@
       "tesla: capex=PaymentsToAcquirePropertyPlantAndEquipment ocf=NetCashProvidedByUsedInOperatingActivities revenue=RevenueFromContractWithCustomerExcludingAssessedTax",
       "tsmc: no us-gaap facts (IFRS filer); figures come from investor materials in M5",
       "asml: capex=none ocf=none revenue=none"
+    ]
+  },
+  {
+    "adapter": "gdelt",
+    "started_at": "2026-12-26T13:45:45.531Z",
+    "finished_at": "2026-12-26T13:46:42.467Z",
+    "status": "ok",
+    "rows": 9,
+    "errors": [],
+    "notes": [
+      "9 headline(s) over 1 day(s)"
+    ]
+  },
+  {
+    "adapter": "rss",
+    "started_at": "2026-12-26T13:46:42.470Z",
+    "finished_at": "2026-12-26T13:46:43.263Z",
+    "status": "ok",
+    "rows": 0,
+    "errors": [],
+    "notes": [
+      "0 headline(s) over 1 day(s)"
+    ]
+  },
+  {
+    "adapter": "bloomberg",
+    "started_at": "2026-12-26T13:46:43.266Z",
+    "finished_at": "2026-12-26T13:46:43.266Z",
+    "status": "skipped",
+    "rows": 0,
+    "errors": [],
+    "notes": [
+      "not licensed: disabled stub, no scraping"
+    ]
+  },
+  {
+    "adapter": "ft",
+    "started_at": "2026-12-26T13:46:43.269Z",
+    "finished_at": "2026-12-26T13:46:43.269Z",
+    "status": "skipped",
+    "rows": 0,
+    "errors": [],
+    "notes": [
+      "not licensed: disabled stub, no scraping"
     ]
   }
 ]
