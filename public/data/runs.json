@@ -543,50 +543,6 @@
     ]
   },
   {
-    "adapter": "gdelt",
-    "started_at": "2026-12-14T14:54:45.676Z",
-    "finished_at": "2026-12-14T14:55:46.776Z",
-    "status": "ok",
-    "rows": 14,
-    "errors": [],
-    "notes": [
-      "14 headline(s) over 1 day(s)"
-    ]
-  },
-  {
-    "adapter": "rss",
-    "started_at": "2026-12-14T14:55:46.780Z",
-    "finished_at": "2026-12-14T14:55:47.479Z",
-    "status": "ok",
-    "rows": 0,
-    "errors": [],
-    "notes": [
-      "0 headline(s) over 1 day(s)"
-    ]
-  },
-  {
-    "adapter": "bloomberg",
-    "started_at": "2026-12-14T14:55:47.482Z",
-    "finished_at": "2026-12-14T14:55:47.482Z",
-    "status": "skipped",
-    "rows": 0,
-    "errors": [],
-    "notes": [
-      "not licensed: disabled stub, no scraping"
-    ]
-  },
-  {
-    "adapter": "ft",
-    "started_at": "2026-12-14T14:55:47.485Z",
-    "finished_at": "2026-12-14T14:55:47.485Z",
-    "status": "skipped",
-    "rows": 0,
-    "errors": [],
-    "notes": [
-      "not licensed: disabled stub, no scraping"
-    ]
-  },
-  {
     "adapter": "sec",
     "started_at": "2026-12-15T01:36:52.759Z",
     "finished_at": "2026-12-15T01:36:56.887Z",
@@ -3379,6 +3335,50 @@
     "adapter": "ft",
     "started_at": "2026-12-26T13:46:43.269Z",
     "finished_at": "2026-12-26T13:46:43.269Z",
+    "status": "skipped",
+    "rows": 0,
+    "errors": [],
+    "notes": [
+      "not licensed: disabled stub, no scraping"
+    ]
+  },
+  {
+    "adapter": "gdelt",
+    "started_at": "2026-12-26T22:25:51.613Z",
+    "finished_at": "2026-12-26T22:26:04.562Z",
+    "status": "ok",
+    "rows": 9,
+    "errors": [],
+    "notes": [
+      "9 headline(s) over 1 day(s)"
+    ]
+  },
+  {
+    "adapter": "rss",
+    "started_at": "2026-12-26T22:26:04.586Z",
+    "finished_at": "2026-12-26T22:26:05.209Z",
+    "status": "ok",
+    "rows": 0,
+    "errors": [],
+    "notes": [
+      "0 headline(s) over 1 day(s)"
+    ]
+  },
+  {
+    "adapter": "bloomberg",
+    "started_at": "2026-12-26T22:26:05.217Z",
+    "finished_at": "2026-12-26T22:26:05.217Z",
+    "status": "skipped",
+    "rows": 0,
+    "errors": [],
+    "notes": [
+      "not licensed: disabled stub, no scraping"
+    ]
+  },
+  {
+    "adapter": "ft",
+    "started_at": "2026-12-26T22:26:05.227Z",
+    "finished_at": "2026-12-26T22:26:05.227Z",
     "status": "skipped",
     "rows": 0,
     "errors": [],
