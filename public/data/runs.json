@@ -639,50 +639,6 @@
     ]
   },
   {
-    "adapter": "gdelt",
-    "started_at": "2026-12-16T21:23:42.523Z",
-    "finished_at": "2026-12-16T21:24:37.685Z",
-    "status": "ok",
-    "rows": 53,
-    "errors": [],
-    "notes": [
-      "53 headline(s) over 1 day(s)"
-    ]
-  },
-  {
-    "adapter": "rss",
-    "started_at": "2026-12-16T21:24:37.689Z",
-    "finished_at": "2026-12-16T21:24:38.189Z",
-    "status": "ok",
-    "rows": 15,
-    "errors": [],
-    "notes": [
-      "15 headline(s) over 1 day(s)"
-    ]
-  },
-  {
-    "adapter": "bloomberg",
-    "started_at": "2026-12-16T21:24:38.191Z",
-    "finished_at": "2026-12-16T21:24:38.191Z",
-    "status": "skipped",
-    "rows": 0,
-    "errors": [],
-    "notes": [
-      "not licensed: disabled stub, no scraping"
-    ]
-  },
-  {
-    "adapter": "ft",
-    "started_at": "2026-12-16T21:24:38.193Z",
-    "finished_at": "2026-12-16T21:24:38.193Z",
-    "status": "skipped",
-    "rows": 0,
-    "errors": [],
-    "notes": [
-      "not licensed: disabled stub, no scraping"
-    ]
-  },
-  {
     "adapter": "fred",
     "started_at": "2026-12-17T00:19:37.772Z",
     "finished_at": "2026-12-17T00:19:38.340Z",
@@ -3377,6 +3333,52 @@
     "adapter": "ft",
     "started_at": "2026-12-27T13:59:12.526Z",
     "finished_at": "2026-12-27T13:59:12.526Z",
+    "status": "skipped",
+    "rows": 0,
+    "errors": [],
+    "notes": [
+      "not licensed: disabled stub, no scraping"
+    ]
+  },
+  {
+    "adapter": "gdelt",
+    "started_at": "2026-12-27T22:39:19.116Z",
+    "finished_at": "2026-12-27T22:40:10.633Z",
+    "status": "failed",
+    "rows": 0,
+    "errors": [
+      "…0ASML)%20(invest%20OR%20commitment%20OR%20gigawatt%20OR%20capacity%20OR%20agreement)&mode=ArtList&format=json&maxrecords=250&sort=DateDesc&timespan=1d: HTTP 429"
+    ],
+    "notes": [
+      "0 headline(s) over 1 day(s)"
+    ]
+  },
+  {
+    "adapter": "rss",
+    "started_at": "2026-12-27T22:40:10.635Z",
+    "finished_at": "2026-12-27T22:40:11.138Z",
+    "status": "ok",
+    "rows": 0,
+    "errors": [],
+    "notes": [
+      "0 headline(s) over 1 day(s)"
+    ]
+  },
+  {
+    "adapter": "bloomberg",
+    "started_at": "2026-12-27T22:40:11.140Z",
+    "finished_at": "2026-12-27T22:40:11.141Z",
+    "status": "skipped",
+    "rows": 0,
+    "errors": [],
+    "notes": [
+      "not licensed: disabled stub, no scraping"
+    ]
+  },
+  {
+    "adapter": "ft",
+    "started_at": "2026-12-27T22:40:11.142Z",
+    "finished_at": "2026-12-27T22:40:11.142Z",
     "status": "skipped",
     "rows": 0,
     "errors": [],
