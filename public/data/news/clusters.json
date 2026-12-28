@@ -1,6 +1,6 @@
 {
  "adapter": "news",
- "updated_at": "2026-12-28T07:25:10.058Z",
+ "updated_at": "2026-12-28T22:59:59.169Z",
  "clusters": [
   {
    "id": "c_806995db64",
@@ -1732,23 +1732,6 @@
      "url": "https://openai.com/index/the-kings-trust-and-openai",
      "domain": "openai.com",
      "seen": "2026-11-16T00:00:00.000Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "c_12b9210cca",
-   "entity_ids": [
-    "alphabet"
-   ],
-   "first_seen": "2026-11-13T17:00:00.000Z",
-   "last_seen": "2026-11-13T17:00:00.000Z",
-   "headlines": [
-    {
-     "title": "Connect Google Wallet to Gemini for personal finance insights",
-     "url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/",
-     "domain": "blog.google",
-     "seen": "2026-11-13T17:00:00.000Z",
      "source": "rss"
     }
    ]
