@@ -1,7 +1,196 @@
 {
  "adapter": "news",
- "updated_at": "2026-12-29T07:41:33.951Z",
+ "updated_at": "2026-12-29T20:29:58.212Z",
  "clusters": [
+  {
+   "id": "c_9f56af4597",
+   "entity_ids": [
+    "tesla"
+   ],
+   "first_seen": "2026-12-29T19:00:00Z",
+   "last_seen": "2026-12-29T19:00:00Z",
+   "headlines": [
+    {
+     "title": "Jeff Bezos - backed Slate Auto starts building $24 , 950 electric truck as Tesla Cybertruck winds down",
+     "url": "https://fortune.com/2026/12/29/slate-auto-electric-truck-production-bezos-tesla-cybertruck/",
+     "domain": "fortune.com",
+     "seen": "2026-12-29T19:00:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_b3d83e8f08",
+   "entity_ids": [
+    "anthropic"
+   ],
+   "first_seen": "2026-12-29T19:00:00Z",
+   "last_seen": "2026-12-29T19:00:00Z",
+   "headlines": [
+    {
+     "title": "Cathie Wood and Jim Cramer Are Both Buying Anthropic . The Stock Has Soared 69 % in a Month . Should You Follow Them In ? ",
+     "url": "https://www.aol.com/articles/cathie-wood-jim-cramer-both-175253000.html",
+     "domain": "aol.com",
+     "seen": "2026-12-29T19:00:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_6a0afa7445",
+   "entity_ids": [
+    "tsmc"
+   ],
+   "first_seen": "2026-12-29T18:00:00Z",
+   "last_seen": "2026-12-29T18:30:00Z",
+   "headlines": [
+    {
+     "title": "Should You Buy Taiwan Semiconductor Stock Before Jan . 14 ? ",
+     "url": "https://www.fool.com/investing/2026/12/29/should-you-buy-taiwan-semiconductor-stock-before-jan-14/?source=iedfolrf0000001",
+     "domain": "fool.com",
+     "seen": "2026-12-29T18:00:00Z",
+     "source": "gdelt"
+    },
+    {
+     "title": "Should You Buy Taiwan Semiconductor Stock Before Jan . 14 ? ",
+     "url": "https://www.fool.com/investing/2026/12/29/should-you-buy-taiwan-semiconductor-stock-before-jan-14/",
+     "domain": "fool.com",
+     "seen": "2026-12-29T18:30:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_c9483cc543",
+   "entity_ids": [
+    "amazon"
+   ],
+   "first_seen": "2026-12-29T18:30:00Z",
+   "last_seen": "2026-12-29T18:30:00Z",
+   "headlines": [
+    {
+     "title": "Amazon Data Services agreement calls for Lake O  the Pines water releases through 2035",
+     "url": "https://www.ksla.com/2026/12/29/amazon-data-services-agreement-calls-lake-o-pines-water-releases-through-2035/",
+     "domain": "ksla.com",
+     "seen": "2026-12-29T18:30:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_728d08dbc5",
+   "entity_ids": [
+    "alphabet",
+    "apple"
+   ],
+   "first_seen": "2026-12-29T18:00:00Z",
+   "last_seen": "2026-12-29T18:15:00Z",
+   "headlines": [
+    {
+     "title": "Alphabet vs . Apple : Which AI Stock Is the Better Buy for 2027 and Beyond ? ",
+     "url": "https://www.fool.com/investing/2026/12/29/alphabet-vs-apple-which-ai-stock-is-the-better-buy-for-2027-and-beyond/?source=iedfolrf0000001",
+     "domain": "fool.com",
+     "seen": "2026-12-29T18:00:00Z",
+     "source": "gdelt"
+    },
+    {
+     "title": "Alphabet vs . Apple : Which AI Stock Is the Better Buy for 2027 and Beyond ? ",
+     "url": "https://www.aol.com/articles/alphabet-vs-apple-ai-stock-175002000.html",
+     "domain": "aol.com",
+     "seen": "2026-12-29T18:15:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_07808965e3",
+   "entity_ids": [
+    "apple"
+   ],
+   "first_seen": "2026-12-29T16:00:00Z",
+   "last_seen": "2026-12-29T17:45:00Z",
+   "headlines": [
+    {
+     "title": "Sky drops Apple iPhone price in rare £22 monthly deal - compatible with iOS 27 for less",
+     "url": "https://www.nottinghampost.com/whats-on/shopping/sky-drops-apple-iphone-price-11295464",
+     "domain": "nottinghampost.com",
+     "seen": "2026-12-29T16:00:00Z",
+     "source": "gdelt"
+    },
+    {
+     "title": "Sky drops Apple iPhone price in rare £22 monthly deal - compatible with iOS 27 for less",
+     "url": "https://www.bristolpost.co.uk/whats-on/shopping/sky-drops-apple-iphone-price-11295464",
+     "domain": "bristolpost.co.uk",
+     "seen": "2026-12-29T16:15:00Z",
+     "source": "gdelt"
+    },
+    {
+     "title": "Sky drops Apple iPhone price in rare £22 monthly deal - compatible with iOS 27 for less",
+     "url": "https://www.derbytelegraph.co.uk/whats-on/shopping/sky-drops-apple-iphone-price-11295464",
+     "domain": "derbytelegraph.co.uk",
+     "seen": "2026-12-29T17:15:00Z",
+     "source": "gdelt"
+    },
+    {
+     "title": "Sky drops Apple iPhone price in rare £22 monthly deal - compatible with iOS 27 for less",
+     "url": "https://www.leicestermercury.co.uk/whats-on/shopping/sky-drops-apple-iphone-price-11295464",
+     "domain": "leicestermercury.co.uk",
+     "seen": "2026-12-29T17:45:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_8704cd3962",
+   "entity_ids": [
+    "tesla"
+   ],
+   "first_seen": "2026-12-29T17:45:00Z",
+   "last_seen": "2026-12-29T17:45:00Z",
+   "headlines": [
+    {
+     "title": "A Tesla Model Y Tested $2 , 700 in Roof - Rack Solar Panels to Get 15 Miles a Day , But It Losing 10 % of Its Range at 70 MPH",
+     "url": "https://www.torquenews.com/18013/tesla-model-y-tested-2700-roof-rack-solar-panels-get-15-miles-day-it-s-losing-10-its-range-70",
+     "domain": "torquenews.com",
+     "seen": "2026-12-29T17:45:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_1374ac6c31",
+   "entity_ids": [
+    "samsung"
+   ],
+   "first_seen": "2026-12-29T16:30:00Z",
+   "last_seen": "2026-12-29T16:30:00Z",
+   "headlines": [
+    {
+     "title": "Judge Lets Dua Lipa $15M Samsung TV Box Lawsuit Proceed ; Dismisses Trademark Claim With 14 - Day Fi",
+     "url": "https://www.ibtimes.co.uk/dua-lipa-samsung-tv-box-photo-lawsuit-1841679",
+     "domain": "ibtimes.co.uk",
+     "seen": "2026-12-29T16:30:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_e0c485f47f",
+   "entity_ids": [
+    "tesla"
+   ],
+   "first_seen": "2026-12-29T16:30:00Z",
+   "last_seen": "2026-12-29T16:30:00Z",
+   "headlines": [
+    {
+     "title": "US Judge Officially Closes Elon Musk $40M Tesla SEC Fund After $41 . 53M Paid Out to 3 , 350 Investors",
+     "url": "https://www.ibtimes.co.uk/judge-closes-tesla-musk-investor-compensation-fund-1841621",
+     "domain": "ibtimes.co.uk",
+     "seen": "2026-12-29T16:30:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
   {
    "id": "c_806995db64",
    "entity_ids": [
