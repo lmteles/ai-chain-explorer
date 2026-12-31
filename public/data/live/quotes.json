@@ -1,6 +1,6 @@
 {
  "adapter": "quotes",
- "fetched_at": "2026-12-30T21:28:35.465Z",
+ "fetched_at": "2026-12-31T02:50:06.485Z",
  "metrics": [
   {
    "id": "mkt_microsoft_market_cap",
@@ -74,7 +74,7 @@
    "id": "mkt_nvidia_market_cap",
    "entity_id": "nvidia",
    "key": "market_cap",
-   "value": 3277.68,
+   "value": 3280.08,
    "low": null,
    "high": null,
    "unit": "USD_bn",
@@ -85,7 +85,7 @@
    ],
    "confidence": "high",
    "as_of": "2026-12-30",
-   "note": "NVDA at $136.57. For ADRs, the market cap of the underlying company in USD."
+   "note": "NVDA at $136.67. For ADRs, the market cap of the underlying company in USD."
   },
   {
    "id": "mkt_amd_market_cap",
@@ -125,7 +125,7 @@
    "id": "mkt_tesla_market_cap",
    "entity_id": "tesla",
    "key": "market_cap",
-   "value": 1531.3,
+   "value": 1531.85,
    "low": null,
    "high": null,
    "unit": "USD_bn",
@@ -136,7 +136,7 @@
    ],
    "confidence": "high",
    "as_of": "2026-12-30",
-   "note": "TSLA at $387.4. For ADRs, the market cap of the underlying company in USD."
+   "note": "TSLA at $387.54. For ADRs, the market cap of the underlying company in USD."
   },
   {
    "id": "mkt_tsmc_market_cap",
@@ -5465,7 +5465,7 @@
    "key": "price",
    "period": "2026-12-30",
    "end": "2026-12-30",
-   "value": 387.4,
+   "value": 387.54,
    "unit": "USD",
    "source_ids": [
     "fmp_quotes"

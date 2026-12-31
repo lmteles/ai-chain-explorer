@@ -1,6 +1,6 @@
 {
  "adapter": "macro",
- "fetched_at": "2026-12-30T21:28:35.465Z",
+ "fetched_at": "2026-12-31T02:50:06.484Z",
  "items": [
   {
    "id": "macro_dgs10",
@@ -13,10 +13,6 @@
     "fred_dgs10"
    ],
    "history": [
-    {
-     "date": "2025-12-29",
-     "value": 4.12
-    },
     {
      "date": "2026-01-06",
      "value": 4.18
