@@ -1,7 +1,144 @@
 {
  "adapter": "news",
- "updated_at": "2026-12-31T07:23:27.679Z",
+ "updated_at": "2026-12-31T20:13:36.910Z",
  "clusters": [
+  {
+   "id": "c_531ffd6f3c",
+   "entity_ids": [
+    "anthropic"
+   ],
+   "first_seen": "2026-12-31T19:45:00Z",
+   "last_seen": "2026-12-31T19:45:00Z",
+   "headlines": [
+    {
+     "title": "The SEC kept asking Anthropic about its AI computing deals before the IPO",
+     "url": "https://thenextweb.com/news/anthropic-computing-deals-sec-six-letters-ipo",
+     "domain": "thenextweb.com",
+     "seen": "2026-12-31T19:45:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_7b633bbe93",
+   "entity_ids": [
+    "alphabet"
+   ],
+   "first_seen": "2026-12-31T19:30:00Z",
+   "last_seen": "2026-12-31T19:30:00Z",
+   "headlines": [
+    {
+     "title": "Should Investors Be Worried About Alphabet ? ",
+     "url": "https://www.fool.com/investing/2026/12/31/should-investors-be-worried-about-alphabet/?source=iedfolrf0000001",
+     "domain": "fool.com",
+     "seen": "2026-12-31T19:30:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_3382092df0",
+   "entity_ids": [
+    "apple"
+   ],
+   "first_seen": "2026-12-31T18:30:00Z",
+   "last_seen": "2026-12-31T18:30:00Z",
+   "headlines": [
+    {
+     "title": "New Year sales 2027 are here and Ive found the 45 best deals on Apple Watches , Asics sneakers , LG OLED TVs and more",
+     "url": "https://www.tomsguide.com/sales-events/new-year-sales-2027-are-here-and-ive-found-the-45-best-deals-on-apple-watches-asics-sneakers-lg-oled-tvs-and-more",
+     "domain": "tomsguide.com",
+     "seen": "2026-12-31T18:30:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_a0184859e3",
+   "entity_ids": [
+    "apple"
+   ],
+   "first_seen": "2026-12-31T18:00:00Z",
+   "last_seen": "2026-12-31T18:00:00Z",
+   "headlines": [
+    {
+     "title": "Second Payments Go Out in Apple $95 Million Siri Privacy Settlement",
+     "url": "https://www.iclarified.com/104838/second-payments-go-out-in-apples-95-million-siri-privacy-settlement",
+     "domain": "iclarified.com",
+     "seen": "2026-12-31T18:00:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_612d9b4088",
+   "entity_ids": [
+    "nvidia"
+   ],
+   "first_seen": "2026-12-31T17:45:00Z",
+   "last_seen": "2026-12-31T17:45:00Z",
+   "headlines": [
+    {
+     "title": "2 Things Nvidia Has to Do in 2027 to Hit Wall Street $217 Price Target",
+     "url": "https://www.fool.com/investing/2026/12/31/2-things-nvidia-has-to-do-in-2027-to-hit-wall-street-s-usd217-price-target/?source=iedfolrf0000001",
+     "domain": "fool.com",
+     "seen": "2026-12-31T17:45:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_cfe3ba3c50",
+   "entity_ids": [
+    "anthropic",
+    "tesla"
+   ],
+   "first_seen": "2026-12-31T16:15:00Z",
+   "last_seen": "2026-12-31T16:15:00Z",
+   "headlines": [
+    {
+     "title": "Did Elon Musk SpaceX secretly train Grok on Claude ? He plays it down , touts Tesla Anthropic deal",
+     "url": "https://www.livemint.com/companies/news/did-elon-musk-s-spacex-secretly-train-grok-on-claude-he-plays-it-down-touts-tesla-s-anthropic-deal-11798724541468.html",
+     "domain": "livemint.com",
+     "seen": "2026-12-31T16:15:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_1ba5362673",
+   "entity_ids": [
+    "amazon"
+   ],
+   "first_seen": "2026-12-31T16:15:00Z",
+   "last_seen": "2026-12-31T16:15:00Z",
+   "headlines": [
+    {
+     "title": "$578 Billion AWS Backlog Signals Why Amazon ( NASDAQ : AMZN ) Left Every Rival Hyperscaler Behind In 2026",
+     "url": "https://www.foreignpolicyjournal.com/2026/12/31/578-billion-aws-backlog-signals-why-amazon-nasdaq-amzn-left-every-rival-hyperscaler-behind-in-2026/",
+     "domain": "foreignpolicyjournal.com",
+     "seen": "2026-12-31T16:15:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
+  {
+   "id": "c_605b169a0c",
+   "entity_ids": [
+    "nvidia"
+   ],
+   "first_seen": "2026-12-31T16:00:00Z",
+   "last_seen": "2026-12-31T16:00:00Z",
+   "headlines": [
+    {
+     "title": "Wall Street Thinks Nvidia Will Hit $233 in 2027 . I Think It Will Go Far Higher . ",
+     "url": "https://www.fool.com/investing/2026/12/31/wall-street-thinks-nvidia-will-hit-usd233-in-2027-i-think-it-will-go-far-higher/?source=iedfolrf0000001",
+     "domain": "fool.com",
+     "seen": "2026-12-31T16:00:00Z",
+     "source": "gdelt"
+    }
+   ]
+  },
   {
    "id": "c_9f56af4597",
    "entity_ids": [
@@ -1887,23 +2024,6 @@
      "url": "https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee",
      "domain": "nvidianews.nvidia.com",
      "seen": "2026-11-17T10:00:00.000Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "c_91e58e2ea9",
-   "entity_ids": [
-    "openai"
-   ],
-   "first_seen": "2026-11-16T09:00:00.000Z",
-   "last_seen": "2026-11-16T09:00:00.000Z",
-   "headlines": [
-    {
-     "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
-     "url": "https://openai.com/index/lvmh-media-division-partnership",
-     "domain": "openai.com",
-     "seen": "2026-11-16T09:00:00.000Z",
      "source": "rss"
     }
    ]
