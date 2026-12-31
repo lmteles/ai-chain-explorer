@@ -1,6 +1,6 @@
 {
  "adapter": "news",
- "updated_at": "2026-12-30T19:55:20.193Z",
+ "updated_at": "2026-12-31T07:23:27.679Z",
  "clusters": [
   {
    "id": "c_9f56af4597",
@@ -1904,23 +1904,6 @@
      "url": "https://openai.com/index/lvmh-media-division-partnership",
      "domain": "openai.com",
      "seen": "2026-11-16T09:00:00.000Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "c_e3915f7e4c",
-   "entity_ids": [
-    "openai"
-   ],
-   "first_seen": "2026-11-16T00:00:00.000Z",
-   "last_seen": "2026-11-16T00:00:00.000Z",
-   "headlines": [
-    {
-     "title": "The King’s Trust and OpenAI launch £1m partnership",
-     "url": "https://openai.com/index/the-kings-trust-and-openai",
-     "domain": "openai.com",
-     "seen": "2026-11-16T00:00:00.000Z",
      "source": "rss"
     }
    ]

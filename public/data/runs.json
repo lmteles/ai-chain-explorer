@@ -619,50 +619,6 @@
     ]
   },
   {
-    "adapter": "gdelt",
-    "started_at": "2026-12-19T05:44:11.043Z",
-    "finished_at": "2026-12-19T05:45:04.266Z",
-    "status": "ok",
-    "rows": 16,
-    "errors": [],
-    "notes": [
-      "16 headline(s) over 1 day(s)"
-    ]
-  },
-  {
-    "adapter": "rss",
-    "started_at": "2026-12-19T05:45:04.268Z",
-    "finished_at": "2026-12-19T05:45:04.800Z",
-    "status": "ok",
-    "rows": 6,
-    "errors": [],
-    "notes": [
-      "6 headline(s) over 1 day(s)"
-    ]
-  },
-  {
-    "adapter": "bloomberg",
-    "started_at": "2026-12-19T05:45:04.802Z",
-    "finished_at": "2026-12-19T05:45:04.802Z",
-    "status": "skipped",
-    "rows": 0,
-    "errors": [],
-    "notes": [
-      "not licensed: disabled stub, no scraping"
-    ]
-  },
-  {
-    "adapter": "ft",
-    "started_at": "2026-12-19T05:45:04.804Z",
-    "finished_at": "2026-12-19T05:45:04.804Z",
-    "status": "skipped",
-    "rows": 0,
-    "errors": [],
-    "notes": [
-      "not licensed: disabled stub, no scraping"
-    ]
-  },
-  {
     "adapter": "sec",
     "started_at": "2026-12-19T12:01:17.558Z",
     "finished_at": "2026-12-19T12:01:22.230Z",
@@ -3399,6 +3355,52 @@
       "broadcom: AVGO not covered on the current Financial Modeling Prep plan",
       "samsung: 005930.KS not covered by Financial Modeling Prep",
       "asml: ASML not covered on the current Financial Modeling Prep plan"
+    ]
+  },
+  {
+    "adapter": "gdelt",
+    "started_at": "2026-12-31T07:22:33.181Z",
+    "finished_at": "2026-12-31T07:23:26.883Z",
+    "status": "failed",
+    "rows": 0,
+    "errors": [
+      "…GDELT: {\"articles\": [ { \"url\": \"https://www.morningstar.com/news/dow-jones/20261231266/dow-jones-top-company-headlines-at-1-am-"
+    ],
+    "notes": [
+      "0 headline(s) over 1 day(s)"
+    ]
+  },
+  {
+    "adapter": "rss",
+    "started_at": "2026-12-31T07:23:26.886Z",
+    "finished_at": "2026-12-31T07:23:27.459Z",
+    "status": "ok",
+    "rows": 0,
+    "errors": [],
+    "notes": [
+      "0 headline(s) over 1 day(s)"
+    ]
+  },
+  {
+    "adapter": "bloomberg",
+    "started_at": "2026-12-31T07:23:27.461Z",
+    "finished_at": "2026-12-31T07:23:27.461Z",
+    "status": "skipped",
+    "rows": 0,
+    "errors": [],
+    "notes": [
+      "not licensed: disabled stub, no scraping"
+    ]
+  },
+  {
+    "adapter": "ft",
+    "started_at": "2026-12-31T07:23:27.462Z",
+    "finished_at": "2026-12-31T07:23:27.462Z",
+    "status": "skipped",
+    "rows": 0,
+    "errors": [],
+    "notes": [
+      "not licensed: disabled stub, no scraping"
     ]
   }
 ]
