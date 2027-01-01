@@ -1,6 +1,6 @@
 {
  "adapter": "news",
- "updated_at": "2027-01-01T07:39:44.494Z",
+ "updated_at": "2027-01-01T20:30:40.755Z",
  "clusters": [
   {
    "id": "c_531ffd6f3c",
@@ -2007,23 +2007,6 @@
      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
      "domain": "nvidianews.nvidia.com",
      "seen": "2026-11-17T21:20:00.000Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "c_350fb3acef",
-   "entity_ids": [
-    "nvidia"
-   ],
-   "first_seen": "2026-11-17T10:00:00.000Z",
-   "last_seen": "2026-11-17T10:00:00.000Z",
-   "headlines": [
-    {
-     "title": "NVIDIA Board of Directors Establishes National Security and Export Control Oversight Committee",
-     "url": "https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee",
-     "domain": "nvidianews.nvidia.com",
-     "seen": "2026-11-17T10:00:00.000Z",
      "source": "rss"
     }
    ]
