@@ -1,6 +1,6 @@
 {
  "adapter": "news",
- "updated_at": "2027-01-02T07:09:25.064Z",
+ "updated_at": "2027-01-02T18:44:20.651Z",
  "clusters": [
   {
    "id": "c_531ffd6f3c",
@@ -1915,23 +1915,6 @@
      "url": "https://blogs.microsoft.com/on-the-issues/2026/11/17/how-investment-in-rare-earth-recycling-is-helping-advance-circular-supply-chains-and-creating-opportunities-for-local-communities/",
      "domain": "blogs.microsoft.com",
      "seen": "2026-11-18T21:13:20.000Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "c_9f1f119389",
-   "entity_ids": [
-    "meta"
-   ],
-   "first_seen": "2026-11-18T14:07:00.000Z",
-   "last_seen": "2026-11-18T14:07:00.000Z",
-   "headlines": [
-    {
-     "title": "Meta Welcomes Loblaw as First Canadian Retail Partner to Muse",
-     "url": "https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse/",
-     "domain": "about.fb.com",
-     "seen": "2026-11-18T14:07:00.000Z",
      "source": "rss"
     }
    ]
